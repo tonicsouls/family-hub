@@ -5,9 +5,10 @@ import { redirect } from "next/navigation";
 import Header from "@/components/Header";
 import TodoList from "@/components/TodoList";
 import HabitTracker from "@/components/HabitTracker";
+import FamilyFeed from "@/components/FamilyFeed"; // Import the new component
 import PokemonNews from "@/components/PokemonNews";
 import DailyJoke from "@/components/DailyJoke";
-import HistoryDeepDive from "@/components/HistoryDeepDive"; // Import the new component
+import HistoryDeepDive from "@/components/HistoryDeepDive";
 import { useEffect } from "react";
 
 export default function Home() {
@@ -39,12 +40,14 @@ export default function Home() {
           <TodoList />
           <HabitTracker />
 
+          <FamilyFeed /> {/* Render the new FamilyFeed component */}
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
             <PokemonNews />
             <DailyJoke />
           </div>
 
-          <div className="mt-8"> {/* New section for HistoryDeepDive */}
+          <div className="mt-8">
             <HistoryDeepDive />
           </div>
 
