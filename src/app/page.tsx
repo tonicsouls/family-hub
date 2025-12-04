@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import TodoList from "@/components/TodoList";
 
 export default function Home() {
   return (
@@ -6,13 +7,14 @@ export default function Home() {
       <Header />
       <main className="container mx-auto p-8">
         <h1 className="text-3xl font-bold text-gray-800 mb-6">
-          Family Feed
+          Family Dashboard
         </h1>
-        <div className="bg-white p-6 rounded-lg shadow-md">
-          <p className="text-gray-600">
-            Posts from the family will appear here soon...
-          </p>
-        </div>
+        
+        {/* The TodoList component is now rendered here */}
+        <TodoList />
+
+        {/* We can add other components like the Family Feed here later */}
+
       </main>
     </div>
   );
