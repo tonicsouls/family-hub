@@ -5,7 +5,8 @@ import { redirect } from "next/navigation";
 import Header from "@/components/Header";
 import TodoList from "@/components/TodoList";
 import HabitTracker from "@/components/HabitTracker";
-import PokemonNews from "@/components/PokemonNews"; // Import the new component
+import PokemonNews from "@/components/PokemonNews";
+import DailyJoke from "@/components/DailyJoke"; // Import the new component
 import { useEffect } from "react";
 
 export default function Home() {
@@ -36,7 +37,11 @@ export default function Home() {
           
           <TodoList />
           <HabitTracker />
-          <PokemonNews /> {/* Render the new component */}
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+            <PokemonNews />
+            <DailyJoke />
+          </div>
 
         </main>
       </div>
