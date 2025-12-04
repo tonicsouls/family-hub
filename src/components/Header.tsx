@@ -17,6 +17,11 @@ const Header = () => {
             {status === 'authenticated' && (
               <>
                 <li>
+                  <Link href="/profile" className="hover:text-gray-300">
+                    Profile
+                  </Link>
+                </li>
+                <li>
                   <span className="text-gray-300">Welcome, {session.user?.name}!</span>
                 </li>
                 <li>
