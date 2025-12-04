@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import TodoList from "@/components/TodoList";
+import HabitTracker from "@/components/HabitTracker";
 
 export default function Home() {
   return (
@@ -10,10 +11,11 @@ export default function Home() {
           Family Dashboard
         </h1>
         
-        {/* The TodoList component is now rendered here */}
+        {/* The TodoList component */}
         <TodoList />
 
-        {/* We can add other components like the Family Feed here later */}
+        {/* The HabitTracker component, added below the TodoList */}
+        <HabitTracker />
 
       </main>
     </div>
