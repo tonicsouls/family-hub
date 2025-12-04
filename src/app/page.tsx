@@ -6,7 +6,8 @@ import Header from "@/components/Header";
 import TodoList from "@/components/TodoList";
 import HabitTracker from "@/components/HabitTracker";
 import PokemonNews from "@/components/PokemonNews";
-import DailyJoke from "@/components/DailyJoke"; // Import the new component
+import DailyJoke from "@/components/DailyJoke";
+import HistoryDeepDive from "@/components/HistoryDeepDive"; // Import the new component
 import { useEffect } from "react";
 
 export default function Home() {
@@ -41,6 +42,10 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
             <PokemonNews />
             <DailyJoke />
+          </div>
+
+          <div className="mt-8"> {/* New section for HistoryDeepDive */}
+            <HistoryDeepDive />
           </div>
 
         </main>
