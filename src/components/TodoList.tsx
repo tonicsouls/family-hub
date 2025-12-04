@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, FormEvent } from 'react';
+import { useSession } from 'next-auth/react';
 
 // Define the type for a single todo item
 interface Todo {
@@ -8,9 +9,11 @@ interface Todo {
   task: string;
   is_completed: number; // SQLite uses 0 for false, 1 for true
   created_at: string;
+  user_id: number;
 }
 
 const TodoList = () => {
+  const { data: session } = useSession();
   const [todos, setTodos] = useState<Todo[]>([]);
   const [newTask, setNewTask] = useState('');
   const [isLoading, setIsLoading] = useState(true);
@@ -18,6 +21,7 @@ const TodoList = () => {
 
   // Function to fetch todos from the API
   const fetchTodos = async () => {
+    if (!session) return; // Don't fetch if there's no session
     try {
       const response = await fetch('/api/todos');
       if (!response.ok) {
@@ -32,15 +36,15 @@ const TodoList = () => {
     }
   };
 
-  // Fetch todos when the component mounts
+  // Fetch todos when the component mounts or session changes
   useEffect(() => {
     fetchTodos();
-  }, []);
+  }, [session]);
 
   // Handle the form submission to add a new task
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!newTask.trim()) return;
+    if (!newTask.trim() || !session?.user?.id) return;
 
     try {
       const response = await fetch('/api/todos', {
@@ -48,7 +52,7 @@ const TodoList = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ task: newTask }),
+        body: JSON.stringify({ task: newTask, userId: session.user.id }),
       });
 
       if (!response.ok) {
@@ -67,7 +71,6 @@ const TodoList = () => {
   const handleToggleComplete = async (id: number, currentStatus: number) => {
     const newStatus = !currentStatus;
     
-    // Optimistically update the UI
     setTodos(todos.map(todo => 
       todo.id === id ? { ...todo, is_completed: newStatus ? 1 : 0 } : todo
     ));
@@ -75,21 +78,13 @@ const TodoList = () => {
     try {
       const response = await fetch(`/api/todos/${id}`, {
         method: 'PATCH',
-        headers: {
-          'Content-Type': 'application/json',
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ is_completed: newStatus }),
       });
 
-      if (!response.ok) {
-        throw new Error('Failed to update task status');
-      }
-      // Optionally, you can refetch or update state with the response from the server
-      // const updatedTodo = await response.json();
-      // setTodos(todos.map(todo => todo.id === id ? updatedTodo : todo));
+      if (!response.ok) throw new Error('Failed to update task status');
 
     } catch (err) {
-      // If the API call fails, revert the optimistic update
       setTodos(todos.map(todo => 
         todo.id === id ? { ...todo, is_completed: currentStatus } : todo
       ));

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, FormEvent } from 'react';
+import { useSession } from 'next-auth/react';
 
 // Define types for our data
 interface Habit {
@@ -17,6 +18,7 @@ interface HabitEntry {
 }
 
 const HabitTracker = () => {
+  const { data: session } = useSession();
   const [habits, setHabits] = useState<Habit[]>([]);
   const [entries, setEntries] = useState<HabitEntry[]>([]);
   const [newHabit, setNewHabit] = useState('');
@@ -25,6 +27,7 @@ const HabitTracker = () => {
 
   // Fetch both habits and today's entries when the component mounts
   useEffect(() => {
+    if (!session) return; // Don't fetch if no session
     const fetchData = async () => {
       try {
         const [habitsResponse, entriesResponse] = await Promise.all([
@@ -45,14 +48,14 @@ const HabitTracker = () => {
       }
     };
     fetchData();
-  }, []);
+  }, [session]);
 
   // Handle the form submission to add a new habit
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!newHabit.trim()) return;
+    if (!newHabit.trim() || !session?.user?.id) return;
     try {
-      const userId = 1; // Hardcoded for now
+      const userId = session.user.id;
       const response = await fetch('/api/habits', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -77,7 +80,6 @@ const HabitTracker = () => {
       });
       if (!response.ok) throw new Error('Failed to update habit status');
       
-      // Refetch entries to update the UI
       const entriesResponse = await fetch('/api/habits/entries');
       const entriesData = await entriesResponse.json();
       setEntries(entriesData);
@@ -87,7 +89,6 @@ const HabitTracker = () => {
     }
   };
 
-  // Create a set of completed habit IDs for quick lookups
   const completedHabitIds = new Set(entries.map(entry => entry.habit_id));
 
   return (

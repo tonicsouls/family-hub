@@ -1,15 +1,20 @@
 import { db } from '@/lib/db';
 import { NextResponse } from 'next/server';
+import { getServerSession } from 'next-auth/next';
+import { authOptions } from '../auth/[...nextauth]/route';
 
 /**
- * Handles GET requests to fetch all habits.
- * For simplicity, this fetches all habits. A future enhancement could be to fetch habits per user.
+ * Handles GET requests to fetch all habits for the logged-in user.
  */
 export async function GET() {
+  const session = await getServerSession(authOptions);
+
+  if (!session?.user?.id) {
+    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
+  }
+
   try {
-    // In a real app, you'd likely fetch habits for the logged-in user.
-    // SELECT h.*, he.entry_date FROM habits h LEFT JOIN habit_entries he ON h.id = he.habit_id WHERE he.entry_date = CURRENT_DATE
-    const habits = db.prepare('SELECT * FROM habits ORDER BY created_at DESC').all();
+    const habits = db.prepare('SELECT * FROM habits WHERE user_id = ? ORDER BY created_at DESC').all(session.user.id);
     return NextResponse.json(habits);
   } catch (error) {
     console.error('Failed to fetch habits:', error);
@@ -18,23 +23,24 @@ export async function GET() {
 }
 
 /**
- * Handles POST requests to create a new habit.
+ * Handles POST requests to create a new habit for the logged-in user.
  */
 export async function POST(request: Request) {
+  const session = await getServerSession(authOptions);
+
+  if (!session?.user?.id) {
+    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
+  }
+
   try {
-    const { name, userId } = await request.json();
+    const { name } = await request.json();
 
     if (!name) {
       return NextResponse.json({ message: 'Habit name is required' }, { status: 400 });
     }
     
-    // In a real app, userId would come from the session. We'll pass it for now.
-    if (!userId) {
-       return NextResponse.json({ message: 'User ID is required' }, { status: 400 });
-    }
-
     const stmt = db.prepare('INSERT INTO habits (name, user_id) VALUES (?, ?)');
-    const info = stmt.run(name, userId);
+    const info = stmt.run(name, session.user.id);
 
     const newHabit = db.prepare('SELECT * FROM habits WHERE id = ?').get(info.lastInsertRowid);
 

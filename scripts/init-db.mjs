@@ -3,6 +3,7 @@
 
 import Database from 'better-sqlite3';
 import path from 'path';
+import bcrypt from 'bcryptjs';
 
 // Note: We are creating a new, separate connection here for the script
 // to avoid any issues with module resolution or paths when running from the CLI.
@@ -86,8 +87,19 @@ try {
   console.log('Executing CREATE TABLE statements...');
   db.exec(createTablesSQL);
   console.log('Database tables created successfully.');
+
+  // Now, seed the database with a test user
+  console.log('Seeding database with a test user...');
+  const salt = bcrypt.genSaltSync(10);
+  const hash = bcrypt.hashSync('password', salt);
+  const insertUserStmt = db.prepare(
+    'INSERT INTO users (name, username, password_hash) VALUES (?, ?, ?)'
+  );
+  insertUserStmt.run('Darryl Erby', 'darry', hash);
+  console.log('Test user "darry" with password "password" created successfully.');
+
 } catch (err) {
-  console.error('Error creating database tables:', err);
+  console.error('Error initializing database:', err);
 } finally {
   db.close();
   console.log('Database connection closed.');
