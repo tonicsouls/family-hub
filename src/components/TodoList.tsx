@@ -55,12 +55,45 @@ const TodoList = () => {
         throw new Error('Failed to add task');
       }
 
-      // Add the new task to the list optimistically or refetch
       const newTodo = await response.json();
       setTodos([newTodo, ...todos]);
       setNewTask(''); // Clear the input field
     } catch (err) {
       setError(err instanceof Error ? err.message : 'An unknown error occurred');
+    }
+  };
+
+  // Handle toggling the completion status of a todo
+  const handleToggleComplete = async (id: number, currentStatus: number) => {
+    const newStatus = !currentStatus;
+    
+    // Optimistically update the UI
+    setTodos(todos.map(todo => 
+      todo.id === id ? { ...todo, is_completed: newStatus ? 1 : 0 } : todo
+    ));
+
+    try {
+      const response = await fetch(`/api/todos/${id}`, {
+        method: 'PATCH',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ is_completed: newStatus }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to update task status');
+      }
+      // Optionally, you can refetch or update state with the response from the server
+      // const updatedTodo = await response.json();
+      // setTodos(todos.map(todo => todo.id === id ? updatedTodo : todo));
+
+    } catch (err) {
+      // If the API call fails, revert the optimistic update
+      setTodos(todos.map(todo => 
+        todo.id === id ? { ...todo, is_completed: currentStatus } : todo
+      ));
+      setError(err instanceof Error ? err.message : 'Failed to update task');
     }
   };
 
@@ -97,11 +130,18 @@ const TodoList = () => {
               key={todo.id}
               className="flex items-center justify-between p-3 border-b border-gray-200"
             >
-              <span className={`flex-grow ${todo.is_completed ? 'line-through text-gray-500' : ''}`}>
+              <span 
+                className={`flex-grow cursor-pointer ${todo.is_completed ? 'line-through text-gray-500' : ''}`}
+                onClick={() => handleToggleComplete(todo.id, todo.is_completed)}
+              >
                 {todo.task}
               </span>
-              {/* Note: Checkbox functionality for completion will be added next */}
-              <input type="checkbox" checked={!!todo.is_completed} readOnly className="ml-4 h-5 w-5"/>
+              <input 
+                type="checkbox" 
+                checked={!!todo.is_completed} 
+                onChange={() => handleToggleComplete(todo.id, todo.is_completed)}
+                className="ml-4 h-5 w-5 cursor-pointer"
+              />
             </li>
           ))
         ) : (
