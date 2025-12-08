@@ -78,6 +78,21 @@ export default function DashboardContent() {
 
                 {/* Notifications */}
                 <div className="lg:col-span-1 flex flex-col gap-6">
+                    {/* Ask Gemini Widget */}
+                    <Link href="/chat" onClick={() => localStorage.setItem('chatTab', 'gemini')} className="block group">
+                        <div className="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl p-6 text-white shadow-lg shadow-blue-500/20 transition transform group-hover:scale-[1.02]">
+                            <div className="flex items-center gap-3 mb-3">
+                                <span className="material-symbols-outlined text-3xl">sparkle</span>
+                                <h3 className="text-xl font-bold">Ask Gemini</h3>
+                            </div>
+                            <p className="text-blue-100 text-sm mb-4">Need help with homework or a fun idea? Ask your AI assistant.</p>
+                            <div className="flex items-center gap-2 text-sm font-bold bg-white/20 rounded-lg px-3 py-2 w-fit">
+                                <span>Start Chatting</span>
+                                <span className="material-symbols-outlined text-sm">arrow_forward</span>
+                            </div>
+                        </div>
+                    </Link>
+
                     <div className="bg-white dark:bg-[#111418] rounded-xl p-6">
                         <div className="flex justify-between items-center mb-4">
                             <h3 className="text-lg font-bold text-gray-900 dark:text-white">Notifications</h3>
