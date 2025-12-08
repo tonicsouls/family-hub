@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import QuotesEngine from "@/components/QuotesEngine";
 
 export default function AlwaysOnPage() {
     return (
@@ -27,12 +28,7 @@ export default function AlwaysOnPage() {
             </div>
 
             {/* Quote Card */}
-            <div className="bg-white/5 backdrop-blur-xl p-6 rounded-xl border border-white/10">
-                <blockquote className="text-center">
-                    <p className="font-serif-display text-2xl italic text-zinc-100 leading-relaxed">"The only way to do great work is to love what you do."</p>
-                    <cite className="block font-sans text-sm font-medium text-zinc-400 mt-4 not-italic">— Steve Jobs</cite>
-                </blockquote>
-            </div>
+            <QuotesEngine />
 
             {/* Stocks Ticker Placeholder */}
             <div className="bg-white/5 backdrop-blur-xl rounded-xl border border-white/10 p-6">

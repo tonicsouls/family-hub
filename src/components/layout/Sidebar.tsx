@@ -52,6 +52,31 @@ export default function Sidebar() {
                             <span className="material-symbols-outlined">settings</span>
                             <p className="text-sm font-medium leading-normal">Settings</p>
                         </Link>
+
+                        <div className="pt-4 mt-2 border-t border-white/10">
+                            <p className="px-3 text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">My Family</p>
+                            <Link
+                                href="/isaac"
+                                className={`flex items-center gap-3 px-3 py-2 rounded-lg ${isActive('/isaac') ? 'bg-primary/20 text-primary' : 'text-gray-300 hover:bg-white/10'}`}
+                            >
+                                <span className="material-symbols-outlined">child_care</span>
+                                <p className="text-sm font-medium leading-normal">Isaac</p>
+                            </Link>
+                            <Link
+                                href="/nigel"
+                                className={`flex items-center gap-3 px-3 py-2 rounded-lg ${isActive('/nigel') ? 'bg-primary/20 text-primary' : 'text-gray-300 hover:bg-white/10'}`}
+                            >
+                                <span className="material-symbols-outlined">sports_esports</span>
+                                <p className="text-sm font-medium leading-normal">Nigel</p>
+                            </Link>
+                            <Link
+                                href="/dad"
+                                className={`flex items-center gap-3 px-3 py-2 rounded-lg ${isActive('/dad') ? 'bg-primary/20 text-primary' : 'text-gray-300 hover:bg-white/10'}`}
+                            >
+                                <span className="material-symbols-outlined">work</span>
+                                <p className="text-sm font-medium leading-normal">Dad</p>
+                            </Link>
+                        </div>
                     </div>
                 </div>
             </div>
