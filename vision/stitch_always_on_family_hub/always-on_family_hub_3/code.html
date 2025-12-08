@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Always-On Family Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+      .ticker {
+        animation: ticker-scroll 40s linear infinite;
+        will-change: transform;
+      }
+      @keyframes ticker-scroll {
+        0% { transform: translateX(100%); }
+        100% { transform: translateX(-100%); }
+      }
+      .ticker-container:hover .ticker {
+        animation-play-state: paused;
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "1rem",
+              "lg": "2rem",
+              "xl": "3rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex h-20 items-center justify-between bg-background-dark/80 px-4 backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center justify-start" data-icon="Placeholder">
+<!-- Spacer -->
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-white">Dashboard</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full bg-transparent p-0 text-base font-bold leading-normal tracking-[0.015em] text-white min-w-0">
+<span class="material-symbols-outlined text-2xl text-white">settings</span>
+</button>
+</div>
+</header>
+<main class="flex-1 space-y-6 p-4 pt-2">
+<!-- Inspirational Quote Card -->
+<section class="flex flex-col justify-center rounded-lg bg-[#1E1E1E] p-6 text-center shadow-lg min-h-[180px]">
+<p class="mb-4 text-2xl font-medium leading-snug tracking-tight text-[#EAEAEA]">“The only way to do great work is to love what you do.”</p>
+<span class="text-sm font-light text-[#A0A0A0]">- Steve Jobs</span>
+</section>
+<!-- Upcoming Events Card -->
+<section class="rounded-lg bg-[#1E1E1E] p-1 shadow-lg">
+<h2 class="px-5 pt-5 pb-3 text-[28px] font-bold leading-tight tracking-light text-white">Upcoming Events</h2>
+<div class="flex flex-col">
+<!-- Event Item 1 -->
+<div class="flex min-h-[72px] items-center gap-4 px-5 py-3">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#007AFF]/20">
+<span class="material-symbols-outlined text-2xl text-[#007AFF]">calendar_month</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-base font-medium leading-normal text-white line-clamp-1">Dr. Smith Appointment</p>
+<p class="text-sm font-normal leading-normal text-[#A0A0A0] line-clamp-2">Family Calendar</p>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-sm font-normal leading-normal text-[#A0A0A0]">Today, 4:30 PM</p>
+</div>
+</div>
+<!-- Event Item 2 -->
+<div class="flex min-h-[72px] items-center gap-4 px-5 py-3">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#FF9500]/20">
+<span class="material-symbols-outlined text-2xl text-[#FF9500]">sports_soccer</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-base font-medium leading-normal text-white line-clamp-1">Soccer Practice</p>
+<p class="text-sm font-normal leading-normal text-[#A0A0A0] line-clamp-2">Kids Calendar</p>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-sm font-normal leading-normal text-[#A0A0A0]">Tomorrow, 6:00 PM</p>
+</div>
+</div>
+<!-- Event Item 3 -->
+<div class="flex min-h-[72px] items-center gap-4 px-5 py-3">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#007AFF]/20">
+<span class="material-symbols-outlined text-2xl text-[#007AFF]">cake</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-base font-medium leading-normal text-white line-clamp-1">Grandma's Birthday</p>
+<p class="text-sm font-normal leading-normal text-[#A0A0A0] line-clamp-2">Family Calendar</p>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-sm font-normal leading-normal text-[#A0A0A0]">Sat, 8:00 PM</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Stock Ticker -->
+<footer class="fixed bottom-0 left-0 w-full bg-black/50 py-2.5 backdrop-blur-sm">
+<div class="ticker-container relative flex w-full overflow-hidden">
+<div class="ticker flex shrink-0 items-center justify-around whitespace-nowrap">
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">AAPL</span>
+<span class="font-medium text-white">172.50</span>
+<span class="flex items-center font-medium text-[#007AFF]">
+<span class="material-symbols-outlined text-sm">arrow_drop_up</span>
+                            2.15
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">TSLA</span>
+<span class="font-medium text-white">180.11</span>
+<span class="flex items-center font-medium text-[#FF3B30]">
+<span class="material-symbols-outlined text-sm">arrow_drop_down</span>
+                            1.03
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">SPY</span>
+<span class="font-medium text-white">508.60</span>
+<span class="flex items-center font-medium text-[#007AFF]">
+<span class="material-symbols-outlined text-sm">arrow_drop_up</span>
+                            5.61
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">GOOGL</span>
+<span class="font-medium text-white">139.75</span>
+<span class="flex items-center font-medium text-[#FF3B30]">
+<span class="material-symbols-outlined text-sm">arrow_drop_down</span>
+                            0.50
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">AMZN</span>
+<span class="font-medium text-white">175.00</span>
+<span class="flex items-center font-medium text-[#007AFF]">
+<span class="material-symbols-outlined text-sm">arrow_drop_up</span>
+                            1.22
+                        </span>
+</div>
+<!-- Duplicate for seamless loop -->
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">AAPL</span>
+<span class="font-medium text-white">172.50</span>
+<span class="flex items-center font-medium text-[#007AFF]">
+<span class="material-symbols-outlined text-sm">arrow_drop_up</span>
+                            2.15
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">TSLA</span>
+<span class="font-medium text-white">180.11</span>
+<span class="flex items-center font-medium text-[#FF3B30]">
+<span class="material-symbols-outlined text-sm">arrow_drop_down</span>
+                            1.03
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">SPY</span>
+<span class="font-medium text-white">508.60</span>
+<span class="flex items-center font-medium text-[#007AFF]">
+<span class="material-symbols-outlined text-sm">arrow_drop_up</span>
+                            5.61
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">GOOGL</span>
+<span class="font-medium text-white">139.75</span>
+<span class="flex items-center font-medium text-[#FF3B30]">
+<span class="material-symbols-outlined text-sm">arrow_drop_down</span>
+                            0.50
+                        </span>
+</div>
+<div class="mx-4 flex items-center gap-2">
+<span class="font-bold text-[#A0A0A0]">AMZN</span>
+<span class="font-medium text-white">175.00</span>
+<span class="flex items-center font-medium text-[#007AFF]">
+<span class="material-symbols-outlined text-sm">arrow_drop_up</span>
+                            1.22
+                        </span>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect, FormEvent } from 'react';
-import { useSession } from 'next-auth/react';
 
 // Define the type for a single todo item
 interface Todo {
@@ -13,7 +12,6 @@ interface Todo {
 }
 
 const TodoList = () => {
-  const { data: session } = useSession();
   const [todos, setTodos] = useState<Todo[]>([]);
   const [newTask, setNewTask] = useState('');
   const [isLoading, setIsLoading] = useState(true);
@@ -21,7 +19,6 @@ const TodoList = () => {
 
   // Function to fetch todos from the API
   const fetchTodos = async () => {
-    if (!session) return; // Don't fetch if there's no session
     try {
       const response = await fetch('/api/todos');
       if (!response.ok) {
@@ -39,12 +36,12 @@ const TodoList = () => {
   // Fetch todos when the component mounts or session changes
   useEffect(() => {
     fetchTodos();
-  }, [session]);
+  }, []); // Empty dependency array means this runs once on mount
 
   // Handle the form submission to add a new task
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!newTask.trim() || !session?.user?.id) return;
+    if (!newTask.trim()) return;
 
     try {
       const response = await fetch('/api/todos', {
@@ -52,7 +49,7 @@ const TodoList = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ task: newTask, userId: session.user.id }),
+        body: JSON.stringify({ task: newTask }),
       });
 
       if (!response.ok) {

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Theme Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13b6ec",
+              "background-light": "#f9f9f9",
+              "background-dark": "#101d22",
+              "text-light-primary": "#222222",
+              "text-dark-primary": "#ffffff",
+              "text-light-secondary": "#6B6B6B",
+              "text-dark-secondary": "#92bbc9",
+              "border-light": "#e0e0e0",
+              "border-dark": "#325a67",
+              "card-light": "#ffffff",
+              "card-dark": "#1a2c33"
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 px-4 pb-2 pt-4 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex size-12 shrink-0 items-center justify-start text-text-light-primary dark:text-text-dark-primary">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-text-light-primary dark:text-text-dark-primary">Theme Settings</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="text-base font-bold leading-normal tracking-[0.015em] text-primary">Save</button>
+</div>
+</header>
+<main class="flex flex-col px-4 pb-28 pt-2">
+<!-- Headline Text -->
+<h1 class="text-text-light-primary dark:text-text-dark-primary tracking-light text-[32px] font-bold leading-tight text-left pb-1 pt-6">Create Your Theme</h1>
+<!-- Body Text -->
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-base font-normal leading-normal pb-6">Pick 2-5 primary colors. The first color will be your main accent.</p>
+<!-- Color Swatch Grid -->
+<div class="flex flex-wrap items-center gap-4 py-2">
+<div class="relative">
+<div class="size-14 rounded-full border-4 border-background-light dark:border-background-dark ring-2 ring-primary" style="background-color: #3b82f6;"></div>
+<button class="absolute -right-1 -top-1 flex size-6 items-center justify-center rounded-full bg-text-light-secondary dark:bg-border-dark">
+<span class="material-symbols-outlined text-background-light dark:text-text-dark-primary !text-sm">close</span>
+</button>
+</div>
+<div class="relative">
+<div class="size-14 rounded-full border-4 border-background-light dark:border-background-dark ring-2 ring-border-light dark:ring-border-dark" style="background-color: #14b8a6;"></div>
+<button class="absolute -right-1 -top-1 flex size-6 items-center justify-center rounded-full bg-text-light-secondary dark:bg-border-dark">
+<span class="material-symbols-outlined text-background-light dark:text-text-dark-primary !text-sm">close</span>
+</button>
+</div>
+<div class="relative">
+<div class="size-14 rounded-full border-4 border-background-light dark:border-background-dark ring-2 ring-border-light dark:ring-border-dark" style="background-color: #f59e0b;"></div>
+<button class="absolute -right-1 -top-1 flex size-6 items-center justify-center rounded-full bg-text-light-secondary dark:bg-border-dark">
+<span class="material-symbols-outlined text-background-light dark:text-text-dark-primary !text-sm">close</span>
+</button>
+</div>
+<button class="flex size-14 items-center justify-center rounded-full border-2 border-dashed border-border-light dark:border-border-dark bg-transparent">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary">add</span>
+</button>
+</div>
+<!-- Section Header -->
+<h3 class="text-text-light-primary dark:text-text-dark-primary text-lg font-bold leading-tight tracking-[-0.015em] pb-3 pt-10">Live Preview</h3>
+<!-- Live Preview Section -->
+<div class="space-y-4 rounded-lg bg-card-light p-4 dark:bg-card-dark">
+<!-- Preview: Header -->
+<div class="flex items-center justify-between">
+<h4 class="text-xl font-bold" style="color: #3b82f6;">Header Text</h4>
+<div class="flex size-8 items-center justify-center rounded-full" style="background-color: #14b8a6;">
+<span class="material-symbols-outlined text-white">gamepad</span>
+</div>
+</div>
+<!-- Preview: Notification -->
+<div class="flex items-start gap-3 rounded-lg p-3" style="background-color: rgba(245, 158, 11, 0.1);">
+<div class="flex size-6 shrink-0 items-center justify-center rounded-full" style="background-color: #f59e0b;">
+<span class="material-symbols-outlined text-white !text-base">notifications</span>
+</div>
+<div>
+<p class="font-bold text-sm text-text-light-primary dark:text-text-dark-primary">Sample Notification</p>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">This is how a message will look.</p>
+</div>
+</div>
+<!-- Preview: Primary Button -->
+<button class="w-full rounded-full py-3.5 text-base font-bold text-white" style="background-color: #3b82f6;">
+                    Primary Button
+                </button>
+</div>
+</main>
+<!-- Fixed Bottom Action Button -->
+<div class="fixed bottom-0 left-0 right-0 bg-gradient-to-t from-background-light/100 to-background-light/0 p-4 pt-8 dark:from-background-dark/100 dark:to-background-dark/0">
+<button class="w-full rounded-full bg-primary py-4 text-center text-lg font-bold text-white shadow-lg shadow-primary/30">
+                Save Theme
+            </button>
+</div>
+</div>
+</body></html>

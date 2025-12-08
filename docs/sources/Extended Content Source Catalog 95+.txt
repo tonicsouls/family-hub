@@ -1,0 +1,1071 @@
+Extended Content Source Catalog: 95+ URLs for the Family Hub
+
+This document expands the foundational content strategy by providing a high volume of curated URLs, ready to be plugged into your AI/Curation Bots. The goal is to provide enough resources to run Tiers 1-3 for several months without repetition.
+
+TIER 1: Daily Feeds & Foundational Content (High Frequency)
+
+These are general, high-refresh sources perfect for daily digests or simplified news feeds.
+
+📰 Isaac's News & Simple Facts (Reading Practice)
+
+ID
+
+Topic
+
+Source URL/Link
+
+Notes
+
+I-N-01
+
+Pokémon Trading Card Game News
+
+https://www.pokemon.com/us/pokemon-tcg/news
+
+Official source for TCG updates. Excellent for simple reading.
+
+I-N-02
+
+Official Pokémon Animated Series
+
+https://www.pokemon.com/us/animation/
+
+Links to latest episodes and trailers (Visual literacy/context).
+
+I-N-03
+
+NASA Kids' Club
+
+https://www.nasa.gov/kidsclub/index.html
+
+Excellent, simple, and trusted source for space news.
+
+I-N-04
+
+Lego Life Magazine
+
+https://www.lego.com/en-us/life/magazine
+
+High-quality, engaging visuals for LEGO updates and build ideas.
+
+I-N-05
+
+Simple Science News for Kids
+
+https://scijinks.gov/
+
+NOAA's site for fun, kid-safe facts on weather and science.
+
+I-N-06
+
+Children's Technology Review
+
+https://childrenstech.com/
+
+Reviews of educational apps and games (Curated by AI bot).
+
+I-N-07
+
+National Geographic Kids
+
+https://kids.nationalgeographic.com/
+
+General interest, simple facts, and high-quality photography.
+
+I-N-08
+
+PBS Kids Learning Games
+
+https://pbskids.org/games/reading
+
+Interactive, free reading games.
+
+I-N-09
+
+Fun Science Facts for 7-Year-Olds
+
+https://www.sciencekids.co.nz/sciencefacts.html
+
+A vast list of simple, pull-quote facts.
+
+I-N-10
+
+Astronomy Magazine for Beginners
+
+https://astronomy.com/for-beginners
+
+Simple introductory articles on astronomy.
+
+I-N-11
+
+NASA JPL Kids Updates
+
+https://www.jpl.nasa.gov/edu/learn/kids/
+
+Simple facts and current mission news.
+
+I-N-12
+
+Britannica Kids - Space Exploration
+
+https://kids.britannica.com/kids/article/space-exploration/353794
+
+Simplified historical facts about space travel.
+
+I-N-13
+
+Fun Space Mission Facts
+
+https://www.learningresources.co.uk/blog/space-facts-for-kids/
+
+Easy-to-digest info on probes and rovers.
+
+I-N-14
+
+Teach Your Monster Phonics Game
+
+https://www.teachyourmonster.org/
+
+Highly recommended free phonics reading game.
+
+I-N-15
+
+Kiz Phonics - Grade 1 Games
+
+https://www.kizphonics.com/materials/phonics-games/
+
+Interactive phonics and word family practice.
+
+💻 Nigel's News & Technical Updates (STEM/Code)
+
+ID
+
+Topic
+
+Source URL/Link
+
+Notes
+
+N-N-01
+
+The Hacker News
+
+https://thehackernews.com/
+
+High-frequency cybersecurity updates (Advanced filtering needed).
+
+N-N-02
+
+Bleeping Computer
+
+https://www.bleepingcomputer.com/
+
+Focus on common vulnerabilities and software updates.
+
+N-N-03
+
+IEEE Spectrum Robotics
+
+https://spectrum.ieee.org/robotics
+
+Professional news on robotics and engineering breakthroughs.
+
+N-N-04
+
+Google AI Blog
+
+https://ai.googleblog.com/
+
+Essential for Vibe Code, Gemini, and LLM updates.
+
+N-N-05
+
+Unity Blog (Game Dev)
+
+https://blog.unity.com/
+
+News on game engine features and development trends.
+
+N-N-06
+
+Unreal Engine News
+
+https://www.unrealengine.com/en-US/news
+
+Updates relevant to his environment creation projects.
+
+N-N-07
+
+Ars Technica - Tech Section
+
+https://arstechnica.com/information-technology/
+
+Deep-dive tech analysis, requires filtering for accessibility.
+
+N-N-08
+
+Khan Academy: Computer Science
+
+https://www.khanacademy.org/computing
+
+Foundational CS concepts, good for contextual reading.
+
+N-N-09
+
+Stack Overflow - Hot Questions
+
+https://stackoverflow.com/questions?tab=hot
+
+Real-time developer questions (Filter for specific tags).
+
+N-N-10
+
+Dark Reading - Cybersecurity
+
+https://www.darkreading.com/
+
+Professional analysis of threats and defenses.
+
+N-N-11
+
+LangChain Documentation
+
+https://www.langchain.com/
+
+Core framework for building LLM applications.
+
+N-N-12
+
+LlamaIndex Documentation
+
+https://docs.llamaindex.ai/en/stable/
+
+Framework for connecting LLMs to external data (RAG).
+
+N-N-13
+
+Hugging Face Transformers
+
+https://huggingface.co/docs/transformers/index
+
+Platform for pre-trained models (Advanced code concepts).
+
+N-N-14
+
+TensorFlow Guides
+
+https://www.tensorflow.org/guide
+
+Google's open-source ML framework documentation.
+
+N-N-15
+
+PyTorch Tutorials
+
+https://pytorch.org/tutorials/
+
+Open-source ML library, often considered beginner-friendly.
+
+TIER 2: Active Skill Builders & Challenges (Interactive & Practice)
+
+This content requires the boys to engage with external tools or complete a task.
+
+🎯 Isaac's Interactive Learning
+
+ID
+
+Content Module
+
+Source URL/Link
+
+Notes
+
+I-S-01
+
+Daily Mate in 1 (Chess)
+
+https://lichess.org/training/mateIn1
+
+Direct link to the easiest level on Lichess.
+
+I-S-02
+
+Chess Kid (Interactive Puzzles)
+
+https://www.chesskid.com/puzzles/mate-in-1
+
+Excellent, kid-friendly interface for chess.
+
+I-S-03
+
+Interactive Solar System Tour
+
+https://solarsystem.nasa.gov/solar-system/our-solar-system/overview/
+
+NASA's interactive overview.
+
+I-S-04
+
+Phonics Game - Starfall
+
+https://www.starfall.com/h/index-phonics.php
+
+Highly-rated free phonics games.
+
+I-S-05
+
+Sight Word Practice
+
+https://www.abcya.com/games/sight_words_bingo
+
+Bingo game for reading fluency.
+
+I-S-06
+
+LEGO Instructions Database
+
+https://www.lego.com/en-us/service/buildinginstructions/
+
+Can inspire Isaac by having the bot randomly select a small LEGO set blueprint.
+
+I-S-07
+
+Simple Machines Guide
+
+https://www.exploratorium.edu/snacks/simple-machines
+
+Interactive demos of physics principles for Rube Goldberg inspiration.
+
+I-S-08
+
+Pokémon Type Matchup Quiz
+
+https://www.serebii.net/pokedex-swsh/
+
+Uses a trusted database to generate quick quizzes (AI-driven).
+
+I-S-09
+
+Constellation Spotting Guide
+
+https://stardate.org/nightsky/constellations
+
+Quick reference for the current season's constellations.
+
+I-S-10
+
+Draw a Pokémon Challenge
+
+https://pokemondb.net/pokedex/random
+
+Random Pokémon generator to inspire drawing/art skills.
+
+I-S-11
+
+LEGO Mech Garchomp MOC (Video)
+
+https://www.youtube.com/watch?v=mBey7fGYeQ0
+
+High-level MOC inspiration (Advanced LEGO building).
+
+I-S-12
+
+LEGO Metagross MOC (Tutorial)
+
+https://www.youtube.com/watch?v=a5ULqljn2fM
+
+Step-by-step LEGO MOC video tutorial.
+
+I-S-13
+
+Pokémon LEGO MOC Compilation
+
+https://www.youtube.com/watch?v=oimxS6KPAeU
+
+Inspiration video for creative MOCs.
+
+I-S-14
+
+Phonics Bloom Games
+
+https://www.phonicsbloom.com/uk/game/list/phonics-games-phase-3
+
+Excellent, structured phonics games.
+
+I-S-15
+
+Reading Eggs Free Games
+
+https://readingeggs.com/games/
+
+Engaging reading skills practice.
+
+I-S-16
+
+NASA Artemis Missions
+
+https://www.nasa.gov/general/artemis/
+
+Simple updates on the current Moon missions.
+
+I-S-17
+
+NASA Mars Rover Updates
+
+https://mars.nasa.gov/msl/home/
+
+Fun facts and pictures from the Curiosity/Perseverance rovers.
+
+I-S-18
+
+ISS Live Camera
+
+https://www.ustream.tv/channel/live-iss-stream
+
+Real-time visual content from space.
+
+I-S-19
+
+LEGO Ideas Submissions
+
+https://ideas.lego.com/discover#recent
+
+Community inspiration for advanced builds.
+
+I-S-20
+
+Simple CVC Phonics Games
+
+https://www.kizphonics.com/
+
+Focus on consonant-vowel-consonant blending.
+
+💻 Nigel's Advanced Skill Challenges
+
+ID
+
+Content Module
+
+Source URL/Link
+
+Notes
+
+N-S-01
+
+Intro to Reverse Engineering
+
+https://www.youtube.com/watch?v=s5FzU_P1i9Y
+
+Beginner video on ethical hacking concepts.
+
+N-S-02
+
+TryHackMe Platform
+
+https://tryhackme.com/
+
+Beginner-friendly paid platform (Link to a free room if available).
+
+N-S-03
+
+Hack The Box - Academy
+
+https://academy.hackthebox.com/
+
+Structured learning paths for cybersecurity.
+
+N-S-04
+
+Python for Everybody (Coursera)
+
+https://www.py4e.com/lessons
+
+Excellent free resource for Python (language of Vibe Code/AI).
+
+N-S-05
+
+Beginner Blender 3D Tutorial
+
+https://www.blender.org/support/tutorials/
+
+Relevant for creating custom models for his game environments.
+
+N-S-06
+
+Roman Concrete Recipe Analysis
+
+https://www.smithsonianmag.com/history/the-secrets-of-roman-concrete-180970347/
+
+Engineering deep-dive (PDF link needed if possible).
+
+N-S-07
+
+Crash Course History - Rome/Byzantium
+
+https://thecrashcourse.com/courses/history
+
+Quick, high-level overview video series.
+
+N-S-08
+
+The Roman Agora 3D Model
+
+https://sketchfab.com/models/roman-agora
+
+Interactive 3D model for architectural study.
+
+N-S-09
+
+Introductory Quantum Physics
+
+https://www.youtube.com/watch?v=fwXqRkFmeM0
+
+MIT OpenCourseWare: Physics.
+
+N-S-10
+
+Vibe Code (LLM/AI Dev Tutorials)
+
+https://ai.google.dev/docs/guides
+
+Official developer guides for Gemini API.
+
+N-S-11
+
+Deep Dive into Hacking (Course Outline)
+
+https://coderedpro.com/products/deep-dive-into-hacking-and-pentesting
+
+Outline of tools and methodologies (e.g., Kali Linux, Nmap).
+
+N-S-12
+
+Certified Ethical Hacker Guide
+
+https://cybersecurityguide.org/resources/ethical-hacker/
+
+Blueprint for skills and career path.
+
+N-S-13
+
+Nmap Network Scanning Tutorial
+
+https://nmap.org/book/man.html
+
+Official documentation/guide for essential hacking tool.
+
+N-S-14
+
+Metasploit Framework Guide
+
+https://www.metasploit.com/get-started
+
+Core tool for exploitation and vulnerability assessment.
+
+N-S-15
+
+BASH Scripting for Automation
+
+https://www.shellscript.sh/
+
+Essential skill for automating security tasks.
+
+TIER 3: Deep Dive & Creation (Long-Form & Project Resources)
+
+These sources are meant for dedicated weekly or weekend projects, encouraging deep focus and creative output.
+
+🏛️ Nigel's Long-Form Research & Projects (35 Sources)
+
+ID
+
+Topic
+
+Source URL/Link
+
+Curated Resource Type
+
+N-D-01
+
+The Pantheon Dome Analysis
+
+https://smarthistory.org/the-pantheon/
+
+Video Essay
+
+N-D-02
+
+Hagia Sophia Construction
+
+https://www.khanacademy.org/humanities/medieval-world/early-medieval-art/constantinople-byzantium/v/hagia-sophia
+
+Video Lecture
+
+N-D-03
+
+Roman Aqueduct Engineering
+
+https://www.history.com/news/what-romans-invented
+
+Article
+
+N-D-04
+
+Richard Feynman Biography
+
+https://www.feynman.com/
+
+Official Site/Resource Hub
+
+N-D-05
+
+Richard Feynman Lectures (Video)
+
+https://www.youtube.com/watch?v=v3pYQqx5b30
+
+Full Lecture Series
+
+N-D-06
+
+Quantum Mechanics Simplified
+
+https://www.pbs.org/wgbh/nova/article/quantum-physics-for-beginners/
+
+PBS Article
+
+N-D-07
+
+Special Relativity Basics
+
+https://www.einstein-online.info/en/spotlight/special-relativity/
+
+Explainer
+
+N-D-08
+
+Cryptography 101
+
+https://www.coursera.org/learn/cryptography
+
+Free Course Link
+
+N-D-09
+
+Web Application Security Guide
+
+https://owasp.org/www-project-top-ten/
+
+Technical Standard
+
+N-D-10
+
+Game Design Principles
+
+https://www.gamasutra.com/view/news/
+
+Industry Articles
+
+N-D-11
+
+Renaissance Art & Science
+
+https://www.metmuseum.org/toah/hd/rena/hd_rena.htm
+
+Museum Resource
+
+N-D-12
+
+Leonardo da Vinci's Inventions
+
+https://www.leonardodavinci.net/
+
+Comprehensive Resource
+
+N-D-13
+
+Punic Wars Overview
+
+https://www.worldhistory.org/punic_wars/
+
+Academic Summary
+
+N-D-14
+
+Fall of the Roman Republic
+
+https://www.youtube.com/watch?v=FU9p7n3_9Kk
+
+Documentary Clip
+
+N-D-15
+
+Simulation Hypothesis Debate
+
+https://www.youtube.com/watch?v=wgSg974dZ8w
+
+Deep Philosophical Video
+
+N-D-16
+
+CTF Time (Capture The Flag)
+
+https://ctftime.org/
+
+Competition/Challenge Calendar
+
+N-D-17
+
+The History of Robotics
+
+https://www.robotics.org/news/
+
+Industry Association News
+
+N-D-18
+
+Unreal Engine 5 Documentation
+
+https://docs.unrealengine.com/5.0/en-US/
+
+Official Engine Documentation
+
+N-D-19
+
+IBM WatsonX AI Guide
+
+https://www.ibm.com/watsonx/
+
+Relevant to your strategic partnership interest.
+
+N-D-20
+
+Tech Ethics & AI Policy
+
+https://www.brookings.edu/topic/artificial-intelligence/
+
+Policy Think Tank
+
+N-D-21
+
+LangChain for LLM Development
+
+https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/
+
+DeepLearning.AI Course Link
+
+N-D-22
+
+Haystack LLM Framework
+
+https://haystack.deepset.ai/
+
+Open-source RAG/Search framework.
+
+N-D-23
+
+Dify Open-Source LLMOps
+
+https://dify.ai/
+
+Platform for building and managing AI apps.
+
+N-D-24
+
+VLLM for LLM Optimization
+
+https://vllm.ai/
+
+Advanced topic: optimizing LLM inference speed.
+
+N-D-25
+
+Unstructured (Data Pre-processing)
+
+https://unstructured.io/
+
+Tool for cleaning diverse data formats for LLMs.
+
+N-D-26
+
+Roman and Byzantine Brick Analysis
+
+https://www.researchgate.net/publication/288186724_Analysis_and_characterization_of_Roman_and_Byzantine_fired_bricks_from_Greece
+
+Academic Paper (Requires filtering for key findings).
+
+N-D-27
+
+Roman Mortars & Pozzolanic Concrete
+
+https://open.clemson.edu/cgi/viewcontent.cgi?article=1909&context=all_theses
+
+Thesis on Roman building materials.
+
+N-D-28
+
+Engineering of Roman Babylon Bricks
+
+https://www.scirp.org/journal/paperinformation?paperid=83923
+
+Case study on material properties.
+
+N-D-29
+
+The Science of Roman Concrete
+
+https://science.org/content/article/secrets-ancient-roman-concrete-long-ago-exposed
+
+Deep article on concrete composition.
+
+N-D-30
+
+Byzantine Architectural Elements
+
+https://www.metmuseum.org/toah/hd/byza/hd_byza.htm
+
+Museum resource on architectural styles.
+
+N-D-31
+
+Advanced Quantum Mechanics Concepts
+
+https://plato.stanford.edu/entries/qt-quantgrav/
+
+Stanford Encyclopedia of Philosophy (Advanced Physics).
+
+N-D-32
+
+LLM Framework Comparison
+
+https://zilliz.com/blog/10-open-source-llm-frameworks-developers-cannot-ignore-in-2025
+
+Article comparing LangChain, LlamaIndex, etc.
+
+N-D-33
+
+Godot Engine (Game Dev Alternative)
+
+https://docs.godotengine.org/en/stable/
+
+Open-source alternative to Unity/Unreal.
+
+N-D-34
+
+Intro to Network Segmentation
+
+https://www.cisco.com/c/en/us/products/security/network-segmentation.html
+
+Network security deep dive.
+
+N-D-35
+
+Advanced Python Decorators
+
+https://realpython.com/primer-on-python-decorators/
+
+Deep coding topic for Vibe Code enhancement.
+
+🚀 Isaac's Creative & Family Projects (25 Sources)
+
+ID
+
+Topic
+
+Source URL/Link
+
+Curated Resource Type
+
+I-D-01
+
+Rube Goldberg Machine Tutorials
+
+https://www.rubegoldberg.com/tutorials/
+
+Official How-To Guide
+
+I-D-02
+
+Simple Paper Airplane Projects
+
+https://www.foldnfly.com/#/
+
+Easy Engineering Activity
+
+I-D-03
+
+Beginner Constellation Guide (Printable)
+
+https://www.skymaps.com/
+
+Monthly Sky Maps
+
+I-D-04
+
+Pokémon Coloring Pages (Printable)
+
+https://www.pokemon.com/us/coloring-pages
+
+Art/Creative Activity
+
+I-D-05
+
+Space-Themed Story Starters
+
+https://www.scholastic.com/teachers/blog-posts/teaching-content/writing-prompts-space-and-planets/
+
+Creative Writing Prompts
+
+I-D-06
+
+Simple Stop-Motion Animation Tutorial
+
+https://www.youtube.com/watch?v=3-M9X01_P1k
+
+Hands-On Digital Project
+
+I-D-07
+
+LEGO Brick Separator Ideas
+
+https://brickset.com/article/8100/creative-uses-for-the-brick-separator
+
+LEGO Hacking Tips
+
+I-D-08
+
+Audible/Story Time for Kids
+
+https://stories.audible.com/discovery
+
+Audio Reading Alternative
+
+I-D-09
+
+Make a Simple Robot Hand
+
+https://www.instructables.com/Simple-Robotic-Hand/
+
+DIY Engineering Project
+
+I-D-10
+
+Fun Facts about Planets
+
+https://www.nationalgeographic.com/science/article/fun-facts-about-the-planets
+
+General Knowledge
+
+I-D-11
+
+Coding for Kids (Scratch)
+
+https://scratch.mit.edu/ideas
+
+Intro to Block Coding
+
+I-D-12
+
+Simple Magic Tricks for Kids
+
+https://www.thesprucecrafts.com/easy-magic-tricks-for-kids-4122176
+
+Performance/Focus Skill
+
+I-D-13
+
+Outdoor Science Experiments
+
+https://littlebinsforlittlehands.com/outdoor-science-experiments/
+
+Hands-On Family Science
+
+I-D-14
+
+Family Trivia Night Questions
+
+https://www.parade.com/1094326/marynliles/trivia-questions-for-kids/
+
+Ready-made family content.
+
+I-D-15
+
+Quick Bedtime Stories (Simple)
+
+https://www.storylineonline.net/
+
+Celebrity-read stories for winding down.
+
+I-D-16
+
+Create Your Own Pokémon (Art Prompt)
+
+https://www.drawyos.com/draw-pokemon-step-by-step
+
+Drawing inspiration/tutorial.
+
+I-D-17
+
+Simple Astronomy Experiments
+
+https://www.sciencebuddies.org/science-fair-projects/grades-k-5/astronomy
+
+Hands-on space projects.
+
+I-D-18
+
+Make a LEGO Maze (Challenge)
+
+https://www.instructables.com/Simple-LEGO-Maze-Game/
+
+DIY LEGO game project.
+
+I-D-19
+
+CBeebies Phonics Games
+
+https://www.bbc.co.uk/cbeebies/games/alphabet-matching-game
+
+BBC's free educational games.
+
+I-D-20
+
+Simple Math Games (ABCya)
+
+https://www.abcya.com/games/counting_money
+
+Basic numeracy practice.
+
+I-D-21
+
+The Cat in the Hat Learning Library
+
+https://www.seussville.com/
+
+Resource for fun, educational books.
+
+I-D-22
+
+Code.org Hour of Code
+
+https://code.org/hourofcode/overview
+
+Beginner-friendly intro to coding concepts.
+
+I-D-23
+
+NASA Science For Kids
+
+https://science.nasa.gov/science-topic/kids/
+
+Detailed but simplified space topics.
+
+I-D-24
+
+Make a Salt Dough Constellation Map
+
+https://www.pinterest.com/pin/184852955567364805/
+
+Creative family project.
+
+I-D-25
+
+The Official Pokémon Podcast

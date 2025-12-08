@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getServerSession } from 'next-auth/next';
-import { authOptions } from '../../auth/[...nextauth]/route';
+
 
 // A static list of kid-friendly jokes
 const jokes = [
@@ -17,12 +16,6 @@ const jokes = [
 ];
 
 export async function GET() {
-  const session = await getServerSession(authOptions);
-
-  if (!session?.user?.id) {
-    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
     // Select a random joke from the list
     const randomJoke = jokes[Math.floor(Math.random() * jokes.length)];

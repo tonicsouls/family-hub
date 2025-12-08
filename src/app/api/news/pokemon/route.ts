@@ -1,18 +1,13 @@
 import { NextResponse } from 'next/server';
-import { getServerSession } from 'next-auth/next';
-import { authOptions } from '../../auth/[...nextauth]/route';
 
 export async function GET() {
-  const session = await getServerSession(authOptions);
-
-  if (!session?.user?.id) {
-    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
-  }
-
   const GNEWS_API_KEY = process.env.GNEWS_API_KEY;
   if (!GNEWS_API_KEY) {
     console.error('GNEWS_API_KEY is not set in environment variables.');
-    return NextResponse.json({ message: 'Server configuration error' }, { status: 500 });
+    return NextResponse.json(
+      { message: 'Pokémon news is unavailable: GNEWS_API_KEY is not configured.', articles: [] },
+      { status: 200 }
+    );
   }
 
   // Define search parameters for GNews.io

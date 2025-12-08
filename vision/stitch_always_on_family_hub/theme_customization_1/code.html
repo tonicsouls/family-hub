@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Theme Customization</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex h-screen w-64 flex-col bg-[#111418] p-4 sticky top-0">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 px-3 py-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Family avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCukw9MCHi4yoMEP-eTOWtM7UwENlSXZYnCz4-iwNssR88RqHFXWQG7gUfvmQ5N5EfwmsMarPnGB6x2UZu7cv2WBMSrjCsogGrpMgkTaxYw3rKcHh7f02ZIsjaVYUF78WVgQ11V98GRd_-Nr5wbmuqWDbZBLb4pMdueYrggIYaaxholVJthsPpEehJHmUoYI3W5KreexG7LDrFvQ7LTRO8M0cO8HjJn63GRy9q45G506BzC1lSgrLbi1srzy5ft77up-mMHzAnbrhw");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">The Miller Family</h1>
+<p class="text-[#9dabb9] text-sm font-normal leading-normal">Online</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">stadia_controller</span>
+<p class="text-sm font-medium leading-normal">Gaming Hub</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">forum</span>
+<p class="text-sm font-medium leading-normal">Family Chat</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">build</span>
+<p class="text-sm font-medium leading-normal">Management</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">palette</span>
+<p class="text-sm font-medium leading-normal">Theme</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white" href="#">
+<span class="material-symbols-outlined">help</span>
+<p class="text-sm font-medium leading-normal">Help &amp; Support</p>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="grid grid-cols-12 gap-8 h-full">
+<!-- Left Column: Controls -->
+<div class="col-span-12 lg:col-span-5 flex flex-col gap-8">
+<!-- PageHeading -->
+<div>
+<div class="flex flex-wrap justify-between gap-3">
+<div class="flex flex-col gap-3">
+<h1 class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Customize Your Hub's Theme</h1>
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">
+                                    Select 2 to 5 primary colors to create a unique look for your dashboard. See your changes live in the preview panel.
+                                </p>
+</div>
+</div>
+</div>
+<!-- Your Colors Section -->
+<div class="space-y-4">
+<h2 class="text-gray-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Your Colors</h2>
+<div class="flex flex-wrap gap-4 items-center p-4 bg-white dark:bg-[#1A1A1D] border border-gray-200 dark:border-gray-800 rounded-xl">
+<div class="relative group">
+<button class="size-10 rounded-full border-2 border-dashed border-gray-400 dark:border-gray-600 ring-primary/50 has-[:checked]:border-[3px] has-[:checked]:border-white dark:has-[:checked]:border-background-dark has-[:checked]:ring" style="background-color: rgb(75, 0, 130);"></button>
+<button class="absolute -top-1 -right-1 bg-gray-600 text-white rounded-full size-5 items-center justify-center hidden group-hover:flex text-xs">
+<span class="material-symbols-outlined !text-sm">close</span>
+</button>
+</div>
+<div class="relative group">
+<button class="size-10 rounded-full border border-gray-300 dark:border-[#3b4754] ring-primary/50 has-[:checked]:border-[3px] has-[:checked]:border-white dark:has-[:checked]:border-background-dark has-[:checked]:ring" style="background-color: rgb(0, 191, 255);"></button>
+<button class="absolute -top-1 -right-1 bg-gray-600 text-white rounded-full size-5 items-center justify-center hidden group-hover:flex text-xs">
+<span class="material-symbols-outlined !text-sm">close</span>
+</button>
+</div>
+<div class="relative group">
+<button class="size-10 rounded-full border border-gray-300 dark:border-[#3b4754] ring-primary/50 has-[:checked]:border-[3px] has-[:checked]:border-white dark:has-[:checked]:border-background-dark has-[:checked]:ring" style="background-color: rgb(255, 215, 0);"></button>
+<button class="absolute -top-1 -right-1 bg-gray-600 text-white rounded-full size-5 items-center justify-center hidden group-hover:flex text-xs">
+<span class="material-symbols-outlined !text-sm">close</span>
+</button>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full border-2 border-dashed border-gray-400 dark:border-gray-600 text-gray-400 dark:text-gray-600 hover:bg-gray-100 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+<!-- Pre-made Palette Section -->
+<div class="space-y-4">
+<h2 class="text-gray-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Or, start with a pre-made palette</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+<button class="flex h-16 w-full flex-col items-center justify-center gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1A1A1D] p-3 ring-2 ring-transparent hover:ring-primary transition-all">
+<div class="flex gap-1.5">
+<div class="size-5 rounded-full" style="background-color: #f94144;"></div>
+<div class="size-5 rounded-full" style="background-color: #f3722c;"></div>
+<div class="size-5 rounded-full" style="background-color: #f9c74f;"></div>
+<div class="size-5 rounded-full" style="background-color: #90be6d;"></div>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">Sunset Vibe</p>
+</button>
+<button class="flex h-16 w-full flex-col items-center justify-center gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1A1A1D] p-3 ring-2 ring-primary transition-all">
+<div class="flex gap-1.5">
+<div class="size-5 rounded-full" style="background-color: #6a00f4;"></div>
+<div class="size-5 rounded-full" style="background-color: #3c096c;"></div>
+<div class="size-5 rounded-full" style="background-color: #10002b;"></div>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">Galaxy</p>
+</button>
+<button class="flex h-16 w-full flex-col items-center justify-center gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1A1A1D] p-3 ring-2 ring-transparent hover:ring-primary transition-all">
+<div class="flex gap-1.5">
+<div class="size-5 rounded-full" style="background-color: #00b4d8;"></div>
+<div class="size-5 rounded-full" style="background-color: #0077b6;"></div>
+<div class="size-5 rounded-full" style="background-color: #03045e;"></div>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">Ocean Deep</p>
+</button>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="mt-auto flex items-center gap-4 pt-8">
+<button class="flex-1 rounded-lg bg-primary py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90">Save Theme</button>
+<button class="flex-1 rounded-lg bg-gray-200 dark:bg-gray-700 py-3 text-sm font-semibold text-gray-900 dark:text-white transition-colors hover:bg-gray-300 dark:hover:bg-gray-600">Reset to Default</button>
+</div>
+</div>
+<!-- Right Column: Live Preview -->
+<div class="col-span-12 lg:col-span-7">
+<div class="sticky top-8 flex h-auto flex-col rounded-xl bg-white dark:bg-[#1A1A1D] p-4 border border-gray-200 dark:border-gray-800">
+<div class="mb-4 flex items-center justify-between">
+<p class="font-semibold text-gray-900 dark:text-white">Live Preview</p>
+<div class="flex items-center gap-1.5 text-gray-400 dark:text-gray-600">
+<div class="size-2 rounded-full bg-current"></div>
+<div class="size-2 rounded-full bg-current"></div>
+<div class="size-2 rounded-full bg-current"></div>
+</div>
+</div>
+<div class="flex-1 rounded-lg bg-background-light dark:bg-background-dark p-6">
+<div class="flex h-full w-full flex-col gap-6">
+<header class="flex items-center justify-between">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white">Gaming Hub</h2>
+<div class="flex items-center gap-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 border-2 border-white dark:border-background-dark" data-alt="User avatar 1" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5Bfyvt5E82wpzbtOJN1Ew75kFhftnLav53m09K16L7bsCvnCcZ3uiVHPo0X-jCAxodW9harUCuN7NGyTDnnXhzXySHwX-SsOKM-Df4b0fcAujCTgQC0jZBnpRzSgmAWCWabZWU8V_QnCg024BMkR0GMgivYjrzMQmkiF4PPH6kOnFLkvV94grq_Xkl-yQHTt0V-SdEmhURkHh-PRUXXdT_rjvGlOodKY_CQ8rEjqiDArEomHMnhtvfapT5S3_RucB71mDXFtVOh8");'></div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 border-2 border-white dark:border-background-dark -ml-4" data-alt="User avatar 2" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZp6wOcJfPUouTvNvYIUH_tsLDe9HK4frLAIEVfuHv6c_zWMETTHEqSSc3FCm-iCjTkUQ4NpzQFkYM6zNg9Uv076qAkNYk12DeQz2rN7sF6R3B7zS_gr_juqGXOPpl4Z3AYA_r8ZSv_4GvCUwm1SPVoI3WeMtnTJpjD2LOk_Cu5m7I8S1ubJ3e95hUt9DYojLZ2J2uzRIpboYDg4gRbb_IpaTVBJnXbtQxtJ1abKYgLKUhDI8whtsUlwnyfI_b9cTfaFE2xFmX-ic");'></div>
+</div>
+</header>
+<div class="grid grid-cols-2 gap-4">
+<div class="rounded-lg p-4" style="background-color: rgba(75, 0, 130, 0.2);">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<div class="rounded-md p-1.5 text-white" style="background-color: rgb(75, 0, 130);">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<p class="font-semibold text-gray-900 dark:text-white">Stellar Odyssey</p>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400">Team is online</p>
+<button class="w-full rounded-md py-1.5 text-sm font-medium text-white" style="background-color: rgb(75, 0, 130);">Join Game</button>
+</div>
+</div>
+<div class="rounded-lg p-4" style="background-color: rgba(0, 191, 255, 0.2);">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<div class="rounded-md p-1.5 text-white" style="background-color: rgb(0, 191, 255);">
+<span class="material-symbols-outlined">sports_esports</span>
+</div>
+<p class="font-semibold text-gray-900 dark:text-white">Pixel Racers</p>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400">Tournament starts soon</p>
+<button class="w-full rounded-md py-1.5 text-sm font-medium text-white" style="background-color: rgb(0, 191, 255);">View Bracket</button>
+</div>
+</div>
+</div>
+<div class="rounded-lg p-4" style="background-color: rgba(255, 215, 0, 0.2);">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3NxNEMZOLjvnYx_53Vi5NVJXiOTjLSVqWIyuW_M87QykAIeCDrOhHZjOndAa-bm2ar3-71pQvFdPiUXs8n5YfqglBEp-rDlo8z69uW3q6KXvZWFE4C-AVPUtl1ejyqJT0aMeKJfYK6r6JSr3xGvsBSQYkYay4O6vkFuIHFiGH9UOyA-ZF2qpCkyyzTOnouOd9c4slpVFxwax7NHNk3MXoWTvcLZo-XfImV9R4uOKvHej2qIJ-1spYrg7syJOUHVIaMzq47PFMifk");'></div>
+<div class="flex flex-col">
+<h3 class="font-medium text-gray-900 dark:text-white">Family Chat</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Jane: Movie night tonight?</p>
+</div>
+</div>
+<button class="rounded-md px-3 py-1.5 text-sm font-medium text-white" style="background-color: rgb(255, 215, 0);">Send Message</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

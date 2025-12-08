@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from 'react';
-import { useSession } from 'next-auth/react';
 
 interface HistoryArticle {
   title: string;
@@ -11,50 +10,73 @@ interface HistoryArticle {
 }
 
 const HistoryDeepDive = () => {
-  const { data: session, status } = useSession();
   const [articles, setArticles] = useState<HistoryArticle[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (status !== 'authenticated') {
-      setIsLoading(false);
-      return;
-    }
-
     const fetchHistoryContent = async () => {
       try {
-        const response = await fetch('/api/history/civilizations');
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 10000); // 10 second timeout
+
+        const response = await fetch('/api/history/civilizations', {
+          signal: controller.signal
+        });
+        clearTimeout(timeoutId);
+
         if (!response.ok) {
           throw new Error('Failed to fetch historical content');
         }
         const data: HistoryArticle[] = await response.json();
         setArticles(data);
       } catch (err) {
-        setError(err instanceof Error ? err.message : 'An unknown error occurred');
+        if (err instanceof Error && err.name === 'AbortError') {
+          setError('Request timed out. Loading historical content takes a moment.');
+        } else {
+          setError(err instanceof Error ? err.message : 'An unknown error occurred');
+        }
       } finally {
         setIsLoading(false);
       }
     };
 
     fetchHistoryContent();
-  }, [session, status]);
+  }, []);
 
   if (isLoading) {
-    return <div className="p-4 text-center">Loading historical insights...</div>;
+    return (
+      <div className="bg-white p-6 rounded-lg shadow-md mt-8">
+        <h2 className="text-2xl font-bold text-gray-800 mb-4">Nigel&apos;s History Deep Dive</h2>
+        <div className="p-4 text-center text-gray-500">Loading historical insights...</div>
+      </div>
+    );
   }
 
   if (error) {
-    return <div className="p-4 text-red-500 text-center">Error: {error}</div>;
+    return (
+      <div className="bg-white p-6 rounded-lg shadow-md mt-8">
+        <h2 className="text-2xl font-bold text-gray-800 mb-4">Nigel&apos;s History Deep Dive</h2>
+        <div className="p-4 text-center text-amber-600 bg-amber-50 rounded-lg">
+          <p>⚠️ {error}</p>
+          <p className="text-sm mt-2">Historical content from Wikipedia is temporarily unavailable.</p>
+        </div>
+      </div>
+    );
   }
 
   if (articles.length === 0) {
-    return <div className="p-4 text-center text-gray-500">No historical content found.</div>;
+    return (
+      <div className="bg-white p-6 rounded-lg shadow-md mt-8">
+        <h2 className="text-2xl font-bold text-gray-800 mb-4">Nigel&apos;s History Deep Dive</h2>
+        <div className="p-4 text-center text-gray-500">No historical content found.</div>
+      </div>
+    );
   }
 
   return (
     <div className="bg-white p-6 rounded-lg shadow-md mt-8">
-      <h2 className="text-2xl font-bold text-gray-800 mb-4">Nigel's History Deep Dive</h2>
+      <h2 className="text-2xl font-bold text-gray-800 mb-4">Nigel&apos;s History Deep Dive</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {articles.map((article) => (
           <a key={article.wikipediaId} href={article.url} target="_blank" rel="noopener noreferrer" className="block border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow p-4">
@@ -69,3 +91,4 @@ const HistoryDeepDive = () => {
 };
 
 export default HistoryDeepDive;
+

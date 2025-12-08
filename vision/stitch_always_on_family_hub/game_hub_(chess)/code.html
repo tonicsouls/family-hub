@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Game Hub (Chess)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex h-screen w-full">
+<!-- Left Sidebar -->
+<aside class="flex w-72 flex-col justify-between border-r border-gray-200/10 bg-background-light dark:bg-background-dark p-4">
+<div class="flex flex-col gap-6">
+<!-- Opponent Info -->
+<div class="flex flex-col gap-3">
+<div class="flex gap-3 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Opponent's avatar, a stylized geometric pattern." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCxMTF7-ZSSAdeV6wXg-VYw4rHSzYVKTxiKJMnBSorMUzi-1Oa2u8xLwBTNRt8KIrjNG43erm2lqohX1V-4lKwNSEar-UtQG3L28E4D-xXWkczjHK_sJMoZ6tKhgp9QNSm83S8ZTiPOgtVxVPHjLT1SqDy9-VJEXRPFT__LjC_m1VxeLJbODdpLWB4RlfSPI46ylF-2MX75sTjQdBuq-2qd9ZrhFJwKrBFmN2VbA0npAPG4iGjJHXIHcmfaX46gjXg32-bLCtGu2Q");'></div>
+<div class="flex flex-col">
+<h1 class="text-gray-900 dark:text-white text-base font-medium leading-normal">Magnus C.</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Captured: ♙♙♘</p>
+</div>
+</div>
+</div>
+<!-- Game Navigation -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary text-xl">grid_view</span>
+<p class="text-primary text-sm font-medium leading-normal">Current Game</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-500/10 cursor-pointer">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 text-xl">history</span>
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Game History</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1">
+<button class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-500/10 cursor-pointer">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 text-xl">handshake</span>
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Offer Draw</p>
+</button>
+<button class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-500/10 cursor-pointer">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 text-xl">flag</span>
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Resign</p>
+</button>
+<button class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-500/10 cursor-pointer">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 text-xl">analytics</span>
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Analyze Game</p>
+</button>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide gap-2">
+<span class="material-symbols-outlined text-xl">arrow_back</span>
+<span class="truncate">Return to Hub</span>
+</button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex flex-1 flex-col p-6 lg:p-8 overflow-y-auto">
+<div class="flex-grow flex items-center justify-center">
+<div class="w-full max-w-2xl aspect-square">
+<img class="w-full h-full object-cover rounded-xl shadow-lg" data-alt="A top-down view of a chessboard mid-game, with wooden pieces on a wooden board." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCciIGaGynKFzK36HufDaipv2qpezIEsjAIpHOGgwMVhzDq9koW7UHcBJJHMNsz5_RwqE0Acn0c8MLnqs9ibJU8ye_znEBZN21KoL0rCZmRhdJZUk87dLPenrk31RgGjsRyka7rcxPnd-VmFYNxi0tOy_IFfKqRUjnxnuG2T0MUbKUq_yjYMTVWw9cGatWn9O9odlRRKC0p4ljKgkn85G2CuwjQ5SuvS5wgVzAv8vMyy_A6g9DnR-GNqsPapeUHzjtE-A2TUONTgOs"/>
+</div>
+</div>
+<!-- Player Info -->
+<div class="mt-6 flex justify-center">
+<div class="flex w-full max-w-4xl p-4 items-center justify-between bg-white dark:bg-black/20 rounded-xl">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-20 h-20" data-alt="Player's avatar, a colorful abstract gradient." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcv0UHB3IRbWY9nO4X9u982LnU4YLURlv79Y8sejeSyy0-pu78hum-OBodoql_vSHXI8kzNfo6wq-Z8HN0ACld6v7rKztWa8APPC4Pvh4pxzQepRmRGOjPaRG82UuJCIdnn2P5HgtYxhZ5erp9uFTV9QvIi03HHOWGxmhwM5z7TefK932POukfuXkEOhMQ4F9iEz6fQwysrEaFTXPePn3OGNv70skuVcMBC5i-QC5SY1M2WmwUJ3eXI_HMaB9tGp4dnz5VprYhNiM");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Your Turn</p>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Captured Pieces: ♟︎♜♝</p>
+</div>
+</div>
+<div class="text-center">
+<p class="text-sm text-gray-500 dark:text-gray-400">Time</p>
+<p class="text-2xl font-semibold text-gray-900 dark:text-white">04:32</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Right Sidebar -->
+<aside class="flex w-80 flex-col border-l border-gray-200/10 bg-white/5 dark:bg-black/20">
+<div class="p-4 border-b border-gray-200/10">
+<h2 class="text-lg font-semibold text-gray-900 dark:text-white">Move History</h2>
+<p class="text-sm text-gray-500 dark:text-gray-400">White's Turn to Move</p>
+</div>
+<div class="flex-grow overflow-y-auto">
+<div class="flex overflow-hidden">
+<table class="w-full text-sm">
+<thead class="sticky top-0 bg-[#1c2127]/80 dark:bg-[#1c2127]/80 backdrop-blur-sm">
+<tr class="text-left">
+<th class="px-4 py-3 font-medium text-gray-600 dark:text-gray-400 w-12">#</th>
+<th class="px-4 py-3 font-medium text-gray-600 dark:text-gray-400">White</th>
+<th class="px-4 py-3 font-medium text-gray-600 dark:text-gray-400">Black</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200/10">
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">1</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">e4</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">e5</td>
+</tr>
+<tr class="bg-primary/10 dark:bg-primary/20">
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">2</td>
+<td class="px-4 py-2.5 text-primary font-medium">Nf3</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Nc6</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">3</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Bb5</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">a6</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">4</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Ba4</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Nf6</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">5</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">O-O</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Be7</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">6</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Re1</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">b5</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">7</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Bb3</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">d6</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">8</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">c3</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">O-O</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">9</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">h3</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Nb8</td>
+</tr>
+<tr>
+<td class="px-4 py-2.5 text-gray-500 dark:text-gray-400">10</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">d4</td>
+<td class="px-4 py-2.5 text-gray-700 dark:text-gray-300">Nbd7</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</aside>
+</div>
+</body></html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home Hub Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex h-screen flex-col justify-between bg-[#111418] p-4 sticky top-0 w-64">
+<div class="flex flex-col gap-8">
+<div class="flex items-center gap-3 px-3">
+<span class="material-symbols-outlined text-primary text-3xl">home</span>
+<h2 class="text-white text-xl font-bold">HomeHub</h2>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-300 hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-sm font-medium leading-normal">Chat</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-300 hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">stadia_controller</span>
+<p class="text-sm font-medium leading-normal">Games</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-300 hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<p class="text-sm font-medium leading-normal">Calendar</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-300 hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-300 hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<p class="text-sm font-medium leading-normal">Notifications</p>
+</a>
+<div class="flex gap-3 items-center border-t border-white/10 pt-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar of Alex Johnson" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfn7gT3Evns8eiRD_66U_jQaytWL-d5oDIs12GCgalJuefJ3zE98CcZMqMPfVVSnQ7iS17U9PT2gyn4C2amDx6n28Wj-pCrToAQiFBlQvxjqnnK280RC4gfgcNmV0adP4b9qUDv-RUF-OPmmbuGykGk_iK8VwMvfzx1aCOnjUpo0KBol9okz-feVpFWTmNamqErl1B0lqT4IjAkqFGkiXR5NuoTxREBUAqp0tObBFcbNAGgfLkYje1VxIaHBRdLbsO0Cvyk0v5Hmc");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Alex Johnson</h1>
+<p class="text-[#9dabb9] text-sm font-normal leading-normal">Online</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="w-full max-w-7xl mx-auto">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 mb-8">
+<div class="flex min-w-72 flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Good Evening, Alex</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Tuesday, 24 October</p>
+</div>
+</div>
+<!-- Dashboard Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Left Column -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<!-- Chat Summary -->
+<div class="bg-white dark:bg-[#111418] rounded-xl p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Recent Conversations</h3>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-4">
+<div class="flex flex-col gap-3 text-center pb-3 items-center">
+<div class="relative">
+<div class="w-24 h-24 bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Group avatar for Family Chat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRg04BMoks8tqDfxhRhnR381DTW9ANCXtneaf7fL-e6cu1RjLxr4UPOBU3BngkrxG2xNXjsoXCTZsu9A7VEYisH5rUiGJGUwynY9Tp86CVRjHxP80bgHgnrsi_MamyMS5Av1qBncsw9BxEgBvwWpywbXMD3qcpPkLFSRk_3Ak3MJqGlHsZbmOdCiC-RqyPqA0AiRDmaOfFg7VNucx6w-yYgnZDMiZWdGyQ5qUiYwDIcNR7s8stwh4WSim7AtnUcWUxUo_KP6d8kj8");'></div>
+<span class="absolute bottom-1 right-1 block h-4 w-4 rounded-full bg-green-500 border-2 border-white dark:border-[#111418]"></span>
+</div>
+<div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Family Chat</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">You: See you soon!</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">2m ago</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 text-center pb-3 items-center">
+<div class="relative">
+<div class="w-24 h-24 bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Avatar of user's Mom" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7czme9LgSHAN8wZ5mbdTMt5jochfAM2RH9BU5eJnIXltMZP1piQpybHqb6H-MEfDySYPR34rP0KnT9-ySpA5POgZy3AJ-frnu1jZRC9Q2fsIr4EZYqJ2bH-GjUZorPtL_VuK1p4TiYybXmiqGNC0XssicRs-h5nQy6VQkX1Zg24FZoIK0nNN_UdzcH0ujzJ6N7wPkRFNvJQpvKGzkGYfR-fvi1i9QCHxBolgFP5GrQWzQZxLyTrWXgXVMjnnBF9oONVXNZ7TFpVQ");'></div>
+</div>
+<div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Mom</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Hey, did you remember...</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">15m ago</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 text-center pb-3 items-center">
+<div class="relative">
+<div class="w-24 h-24 bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Avatar of user's Dad" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCrWrkhUVPyC4UsY4_ztCc_7vSn2_WAfEACm88qdjCx-MYMgQuWfEl3gBiUzMiuVp5QW36zPWHQ2NBeFY-Z5ZUCl2la7Imp7vEiOvHEHqY5Itju-mbbJw2Z-M8sZOk1VB-we5vuSoclRM7iqbcc18Sit61skU7hdCavuZ8prDaHNkZvgXywfwCOXqICUdCnLpqQx5c9Z4Tvm1JhaEpGU2l_mbm9w4L5j98W9XEx-P8Wskd_z7ERWVd_BA7jeTuuWxnrDwdESg8vtpM");'></div>
+</div>
+<div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Dad</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Can you call me back?</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">1h ago</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 text-center pb-3 items-center">
+<div class="relative">
+<div class="w-24 h-24 bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Avatar of user's friend Jessie" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAnyiEwbTcETf995EQc9t_Ohr5MEUPLIwV3ffJH0ZhJ4f_FNwV2eJkG4Z3-P20_GvLcgb_d8DBcGOI9dyvtvHH-_-RC0r-yaSPrH_Yc5LpT5z74TlEeS50uty6YDfrhMGEM64tFdnqOuQ1urv4TRpRt7KmlPW6evPBGPkYx51pMvWh9FXwHiaeWWOUo9ntiP1Yd2dzvObUyqRq_NaKsTxK65n055uHA9yNUQv0WJQtWi7O_v9p0VK0f_7hCUQ9Ouo0RsD_6l_72Gx8");'></div>
+<span class="absolute bottom-1 right-1 block h-4 w-4 rounded-full bg-green-500 border-2 border-white dark:border-[#111418]"></span>
+</div>
+<div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Jessie</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Gaming tonight?</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">3h ago</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Games Summary Card -->
+<div class="bg-white dark:bg-[#111418] rounded-xl p-4">
+<div class="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start">
+<div class="w-full @xl:w-1/2 bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Promotional art for the game Stardew Valley" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0olQMSGldcwL8-EVz4KxGRVPl5s4hKn6R1seCmuJqe0AwnT1zX693QIgHpqyR2hkFb7MPSw-0ogsUoxDq0Kr6-hgk6kk3k6GVupk8oECXNsT9W6sDwks-i8qS3VRrPo7k7382gxK6uY4KYjBScvKDxgczrD1PuPTKGD04-Ejg4JlW_d5XCnK5UqZtySghO0Uz1Um0rOELO1HMrz5_tKi4PTvAahwAK7JP6m5B0IL4tXW4bZY2Sb2qbKmkBnh2-5IoyFylT3VyHD8");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Game Night</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Jessie and Dad are online</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Last played: Stardew Valley</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-medium leading-normal hover:bg-primary/90">
+<span class="truncate">Invite to Play</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="lg:col-span-1 flex flex-col gap-6">
+<!-- Upcoming Events -->
+<div class="bg-white dark:bg-[#111418] rounded-xl p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">What's Happening Today</h3>
+<div class="grid grid-cols-[auto_1fr] gap-x-4">
+<div class="flex flex-col items-center gap-1 pt-3">
+<span class="material-symbols-outlined text-gray-800 dark:text-white">sports_soccer</span>
+<div class="w-[1.5px] bg-gray-200 dark:bg-[#3b4754] h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col py-3 border-b border-gray-200 dark:border-white/10">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Soccer Practice</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">5:00 PM</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-[1.5px] bg-gray-200 dark:bg-[#3b4754] h-2"></div>
+<span class="material-symbols-outlined text-gray-800 dark:text-white">restaurant</span>
+<div class="w-[1.5px] bg-gray-200 dark:bg-[#3b4754] h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col py-3 border-b border-gray-200 dark:border-white/10">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Dinner with Grandparents</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">7:30 PM</p>
+</div>
+<div class="flex flex-col items-center gap-1 pb-3">
+<div class="w-[1.5px] bg-gray-200 dark:bg-[#3b4754] h-2"></div>
+<span class="material-symbols-outlined text-gray-800 dark:text-white">theaters</span>
+</div>
+<div class="flex flex-1 flex-col py-3">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal">Movie Night</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">9:00 PM</p>
+</div>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="bg-white dark:bg-[#111418] rounded-xl p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Quick Actions</h3>
+<div class="flex flex-col gap-3">
+<button class="w-full flex items-center justify-center gap-2 rounded-lg h-12 px-4 bg-primary/20 text-primary text-base font-medium hover:bg-primary/30">
+<span class="material-symbols-outlined">add_task</span>
+<span>Add Task</span>
+</button>
+<button class="w-full flex items-center justify-center gap-2 rounded-lg h-12 px-4 bg-primary/20 text-primary text-base font-medium hover:bg-primary/30">
+<span class="material-symbols-outlined">event</span>
+<span>Schedule Event</span>
+</button>
+<button class="w-full flex items-center justify-center gap-2 rounded-lg h-12 px-4 bg-primary/20 text-primary text-base font-medium hover:bg-primary/30">
+<span class="material-symbols-outlined">forum</span>
+<span>Start Family Chat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

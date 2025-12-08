@@ -1,6 +1,13 @@
 import { db } from '@/lib/db';
 import { NextResponse } from 'next/server';
 
+// Type definitions for database results
+interface HabitEntry {
+  id: number;
+  habit_id: number;
+  entry_date: string;
+}
+
 /**
  * Handles GET requests to fetch all habit entries for the current date.
  */
@@ -34,7 +41,7 @@ export async function POST(request: Request) {
     // Check if an entry already exists for this habit today
     const existingEntry = db.prepare(
       'SELECT id FROM habit_entries WHERE habit_id = ? AND entry_date = ?'
-    ).get(habitId, today);
+    ).get(habitId, today) as HabitEntry | undefined;
 
     if (existingEntry) {
       // If it exists, delete it
@@ -45,7 +52,7 @@ export async function POST(request: Request) {
       // If it doesn't exist, create it
       const stmt = db.prepare('INSERT INTO habit_entries (habit_id, entry_date) VALUES (?, ?)');
       const info = stmt.run(habitId, today);
-      const newEntry = db.prepare('SELECT * FROM habit_entries WHERE id = ?').get(info.lastInsertRowid);
+      const newEntry = db.prepare('SELECT * FROM habit_entries WHERE id = ?').get(info.lastInsertRowid) as HabitEntry;
       return NextResponse.json({ ...newEntry, status: 'created' }, { status: 201 });
     }
 

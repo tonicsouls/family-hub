@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect, FormEvent } from 'react';
-import { useSession } from 'next-auth/react';
 
 interface Post {
   id: number;
@@ -21,7 +20,6 @@ interface Comment {
 }
 
 const FamilyFeed = () => {
-  const { data: session, status } = useSession();
   const [posts, setPosts] = useState<Post[]>([]);
   const [newPostContent, setNewPostContent] = useState('');
   const [newPostImageUrl, setNewPostImageUrl] = useState('');
@@ -36,11 +34,6 @@ const FamilyFeed = () => {
 
   // Fetch all posts
   useEffect(() => {
-    if (status !== 'authenticated') {
-      setLoadingPosts(false);
-      return;
-    }
-
     const fetchPosts = async () => {
       try {
         const response = await fetch('/api/posts');
@@ -57,13 +50,12 @@ const FamilyFeed = () => {
     };
 
     fetchPosts();
-  }, [session, status]);
+  }, []); // Empty dependency array means this runs once on mount
 
   // Handle new post submission
   const handlePostSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (!newPostContent.trim() && !newPostImageUrl.trim()) return;
-    if (status !== 'authenticated') return;
 
     try {
       const response = await fetch('/api/posts', {
@@ -107,7 +99,6 @@ const FamilyFeed = () => {
   const handleCommentSubmit = async (e: FormEvent, postId: number) => {
     e.preventDefault();
     if (!newCommentContent.trim()) return;
-    if (status !== 'authenticated') return;
 
     try {
       const response = await fetch(`/api/posts/${postId}/comments`, {

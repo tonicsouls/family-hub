@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "isaac": "#FF7A5A",
+              "nigel": "#40E0D0",
+              "user-self": "#4A5568",
+              "user-new": "#A78BFA"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="flex h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="flex shrink-0 items-center justify-between whitespace-nowrap border-b border-gray-200/10 dark:border-white/10 px-6 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">Chat Hub</h2>
+</div>
+<div class="flex flex-1 justify-end gap-6">
+<div class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium leading-normal text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white" href="#">Gaming</a>
+<a class="text-sm font-medium leading-normal text-primary" href="#">Communication</a>
+<a class="text-sm font-medium leading-normal text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white" href="#">Management</a>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Customize</span>
+</button>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-white/10 dark:bg-white/10 text-gray-700 dark:text-white hover:bg-white/20 dark:hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar of John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAN_dqVAuIi1CPhtwTaY5Tn0kyxeeBgcds4-_mJelQHYcql06thFeF0qGiKgMRz780FVpCzsWuXjSzQPX_vxSByhz1nZpPErGLQk9DQ0EFcX1DvU1PK4kCQPYgGyrSQZdiyrL5Nwx5xMaJyZSo1YUnCpdfgbFmKSZ7QjuY-E8xjZOP17XzuYXKHZwVYUeb3BInU9SX37xLUrQjdLcxApe2MuvQ7SIMAcGvI6RR8Oblb5o2rp7m1TvnZClIpfHq0oNlHKW6HAxk1lHQ");'></div>
+</div>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<!-- SideNavBar -->
+<aside class="flex h-full w-72 shrink-0 flex-col justify-between border-r border-gray-200/10 dark:border-white/10 bg-background-light/50 dark:bg-background-dark/50 p-4">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-3 px-2">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar of John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8k1u0OyV2epgbBIWhRoT1akvgh9WCIqiqFSuV090fpVNRspOv9dnXArTsy0ITG0nv5tp7ceXx4g6KXkNvVoZ1u-O5cKmtT1AnbKRdkzsSRfNXM4125r7Od64RK1Epc3GQ49T7ehbW1I1j20f0Nh-ETR9FnTGH6-GbpdXKeCt9CxhBDqM5Ts88huAZ-E9GYXhNlrXI6k2AV6g9CwmOAA7KElmBqjgKIBxi51WBN5T2F1L9KXn0_3bUJ12I2rE-IS0y8lLuV8QFSL0");'></div>
+<span class="absolute bottom-0 right-0 block h-2.5 w-2.5 rounded-full bg-green-500 ring-2 ring-background-light dark:ring-background-dark"></span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-base font-medium leading-normal text-gray-900 dark:text-white">John Doe</h1>
+<p class="text-sm font-normal leading-normal text-green-500">Online</p>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex cursor-pointer items-center justify-between gap-3 rounded-lg bg-primary/10 dark:bg-primary/20 px-3 py-2">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">person</span>
+<p class="text-sm font-semibold leading-normal text-primary">Isaac</p>
+</div>
+<span class="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">2</span>
+</div>
+<div class="flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 hover:bg-gray-500/10 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">person</span>
+<p class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300">Nigel</p>
+</div>
+<div class="flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 hover:bg-gray-500/10 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">group</span>
+<p class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300">Family Group</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<button class="flex w-full min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-base">add</span>
+<span class="truncate">New Message</span>
+</button>
+<div class="flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 hover:bg-gray-500/10 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">settings</span>
+<p class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300">Settings</p>
+</div>
+</div>
+</aside>
+<!-- Main Chat Panel -->
+<main class="flex flex-1 flex-col bg-background-light dark:bg-background-dark/80">
+<!-- Chat Header -->
+<div class="flex shrink-0 items-center justify-between border-b border-gray-200/10 dark:border-white/10 px-6 py-3">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-9" data-alt="Avatar for Isaac" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgS_jQJjxYhm3CO6TFYMVqBlDFgFcYIhiTiKdwQA3dZM0HHYWFHp6CMQ3PS17EeoHcwZwgrol4Eib4Yinnie-D9bX-egtL9HZFmDQC6S3XykWij-U9YwIKYuaGFc-inqooD6Oy9gQaQCNKAxmENI1r6mZs8kJo8HKA3f_xUL9swuTgftUScH7dBKE9tQJa9Qxp407oxILCmRYTVf00EuBoGDVLiex7Z3uEkIYVVMl67EcB9_Aks_NRNkiQR9Lw1HbnkykZaIP1RHk");'></div>
+<div>
+<h3 class="font-semibold text-gray-900 dark:text-white">Chat with Isaac</h3>
+<p class="text-xs text-green-500">Online</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-gray-500/10 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">call</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-500/10 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">videocam</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-500/10 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Chat Messages -->
+<div class="flex-1 space-y-6 overflow-y-auto p-6">
+<!-- Message from Isaac -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar for Isaac" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC68ISeKkWELhmvlAsKYjJOV4sq8-ivMNhZ_QSJPc2kUC1Fz153xW7Lu4KRqepGI46CgD4Osjpw0g91RXEimhwh_tO4Mgx3_MYTcb-On8lqT31A1aKw4PSuy3LPsjazCQqOqmQ06wbTnIpPlpYnPfL0ZCYRVbkugOFXUS-qtTF64GfEgUUzBnlpvFrAoBZEJ8pFXnuoDIkt7Kje3jqPASlg86f2C58IF1c0ZWnTr-1b87E7cqrv7YAEfnuSAmYcl08xhSazOgGbRa0");'></div>
+<div class="flex flex-1 flex-col gap-1.5 items-start">
+<div class="flex items-baseline gap-2">
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">Isaac</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">10:30 AM</p>
+</div>
+<p class="text-base font-normal leading-normal flex max-w-md rounded-xl rounded-bl-sm px-4 py-2.5 bg-isaac text-white">Hey, check out this article I found in the Customizer. Super interesting stuff about the new GPU releases.</p>
+<div class="flex max-w-md w-full cursor-pointer items-start gap-3 rounded-xl rounded-bl-sm bg-gray-200 dark:bg-gray-800 p-3 mt-1 hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors">
+<div class="bg-center bg-no-repeat aspect-video bg-cover rounded-lg h-16 w-24" data-alt="Thumbnail for a tech article" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB357TzSJu_jCCxsOne5e6utakwvGM8tKsqLCc7h6uF9NqzmPeHK-Iyv4b0BeIMxD91KdycS3fQWfDEQy_DTIOT06vysvD71QVJkPgGnEZdsDhnjGsecp1IJraav2OOKqJwTpT3_sACPGe6fVnlxAXhqxccRqb5VsWWMBnFH5BsR8ssy8CQrTCSEV86WciWpoS59MGF_VEfcI1IP_6VK_LMXqlLELpEmrJ5_T8VyhOTAzub1Zysfy6Xd3fhwbtGkMGSS3B-RYcpxaY");'></div>
+<div class="flex flex-col gap-1 flex-1">
+<p class="text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">TECHCRUNCH.COM</p>
+<p class="text-sm font-semibold leading-normal text-gray-900 dark:text-white line-clamp-2">The Future of Gaming: Next-Gen GPUs Analyzed</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Message from Self -->
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1.5 items-end">
+<div class="flex items-baseline gap-2">
+<p class="text-xs text-gray-500 dark:text-gray-400">10:31 AM</p>
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">You</p>
+</div>
+<p class="text-base font-normal leading-normal flex max-w-md rounded-xl rounded-br-sm px-4 py-2.5 bg-user-self text-white">Wow, looks cool! Sending it to Nigel now.</p>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar for John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBc0UCxTwQBk-GyZXrX-Coyi7S4x1yCuwZAEqH1KqY3FXJ8kShmn9V6B5HCvMPgAj0Hvsk5uzatGOuBErRy9MlpUR25TyiWGlIpNi6F_VcLWH_zfQblrPAY8-7JvJKZAwumKqsoZ0amqcZKhK4L-gGlDJo5hSXIWinA7_oe3RUiPB7u6_LUHAqoxK0OLTYcs_-igY8o7n4eSI1VPY88bQMbICYjLi3rJkP6LMuKiodbGG_zLcxolRXxD82SCgL4LXUyUfuib_YN_WE");'></div>
+</div>
+<!-- Message from Isaac -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar for Isaac" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCz9T3QmK39RCy1VeTmvVseF9k6JW5uyNnLYFh3FIjmzFiTE8mmvxxNNIackFLrAoBTaWd55ERu6Lg0VNXr3xdjg9XPEfSPvCOlm8SuQql-Qb6Z1QoRtu6KuDvlgIMmWhjS3dKCVUncOyUP2cv6XlsxZ4ZC1HjnjF0mv6Qg6v8Otnjnsv3iNeP5TsaW32dycEB4ofSBCeg7o3gXmjdmdiqclECP8M22N7sDJYjh8TPqoX1wyDZx07iSsvaDIvPqmAIvMSxeztLvLoc");'></div>
+<div class="flex flex-1 flex-col gap-1.5 items-start">
+<div class="flex items-baseline gap-2">
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">Isaac</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">10:32 AM</p>
+</div>
+<p class="text-base font-normal leading-normal flex max-w-md rounded-xl rounded-bl-sm px-4 py-2.5 bg-isaac text-white">What do you think?</p>
+</div>
+</div>
+</div>
+<!-- Message Input -->
+<div class="shrink-0 p-4 border-t border-gray-200/10 dark:border-white/10">
+<div class="flex items-center gap-2 rounded-lg bg-gray-200/50 dark:bg-white/5 p-2">
+<button class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-500/10 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-sm placeholder:text-gray-500 dark:placeholder:text-gray-400 text-gray-900 dark:text-white" placeholder="Type a message..." type="text"/>
+<button class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-500/10 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-9 w-9 bg-primary text-white hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-xl">send</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

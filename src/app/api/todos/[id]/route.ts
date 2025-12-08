@@ -1,18 +1,15 @@
 import { db } from '@/lib/db';
 import { NextResponse } from 'next/server';
 
-interface RouteParams {
-  params: {
-    id: string;
-  };
-}
-
 /**
  * Handles PATCH requests to update a todo item, e.g., mark as complete.
  */
-export async function PATCH(request: Request, { params }: RouteParams) {
+export async function PATCH(
+  request: Request,
+  { params }: { params: Promise<{ id: string }> }
+) {
   try {
-    const { id } = params;
+    const { id } = await params;
     const { is_completed } = await request.json();
 
     if (typeof is_completed !== 'boolean') {
@@ -35,7 +32,8 @@ export async function PATCH(request: Request, { params }: RouteParams) {
 
     return NextResponse.json(updatedTodo);
   } catch (error) {
-    console.error(`Failed to update todo ${params.id}:`, error);
+    console.error(`Failed to update todo:`, error);
     return NextResponse.json({ message: 'Failed to update todo' }, { status: 500 });
   }
 }
+

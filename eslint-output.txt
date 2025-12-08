@@ -1,0 +1,58 @@
+
+C:\Users\Darry\family-hub\src\app\api\history\civilizations\route.ts
+  16:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  35:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\Darry\family-hub\src\app\api\news\pokemon\route.ts
+  35:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\Darry\family-hub\src\app\api\profile\route.ts
+   1:10  warning  'db' is defined but never used       @typescript-eslint/no-unused-vars
+  15:29  warning  'request' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Darry\family-hub\src\components\DailyJokeAndRiddle.tsx
+  32:39  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Darry\family-hub\src\components\DailyJokeAndRiddle.tsx:32:39
+  30 |   // For MVP, we'll just pick a random joke/riddle for demonstration.
+  31 |   // In a real scenario, this would be determined daily, perhaps with a seed.
+> 32 |   const randomJoke = jokes[Math.floor(Math.random() * jokes.length)];
+     |                                       ^^^^^^^^^^^^^ Cannot call impure function
+  33 |   const randomRiddle = riddles[Math.floor(Math.random() * riddles.length)];
+  34 |
+  35 |   return (                    react-hooks/purity
+  33:43  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Darry\family-hub\src\components\DailyJokeAndRiddle.tsx:33:43
+  31 |   // In a real scenario, this would be determined daily, perhaps with a seed.
+  32 |   const randomJoke = jokes[Math.floor(Math.random() * jokes.length)];
+> 33 |   const randomRiddle = riddles[Math.floor(Math.random() * riddles.length)];
+     |                                           ^^^^^^^^^^^^^ Cannot call impure function
+  34 |
+  35 |   return (
+  36 |     <div className="p-5 border border-gray-300 rounded-lg shadow-md mb-6 bg-white">  react-hooks/purity
+  37:70  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              react/no-unescaped-entities
+
+C:\Users\Darry\family-hub\src\components\FamilyFeed.tsx
+  166:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  203:33  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Darry\family-hub\src\components\HistoryDeepDive.tsx
+  50:66  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Darry\family-hub\src\components\PokemonNews.tsx
+  57:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Darry\family-hub\src\components\SciencePhysicsFeed.tsx
+  36:70  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\Darry\family-hub\src\components\WordOfTheDay.tsx
+  76:21  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  76:40  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+Γ£û 15 problems (10 errors, 5 warnings)
+

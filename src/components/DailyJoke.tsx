@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from 'react';
-import { useSession } from 'next-auth/react';
 
 interface Joke {
   setup: string;
@@ -9,17 +8,11 @@ interface Joke {
 }
 
 const DailyJoke = () => {
-  const { data: session, status } = useSession();
   const [joke, setJoke] = useState<Joke | null>(null);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (status !== 'authenticated') {
-      setIsLoading(false);
-      return;
-    }
-
     const fetchJoke = async () => {
       try {
         const response = await fetch('/api/jokes');
@@ -36,7 +29,7 @@ const DailyJoke = () => {
     };
 
     fetchJoke();
-  }, [session, status]);
+  }, []); // Empty dependency array means this runs once on mount
 
   if (isLoading) {
     return (

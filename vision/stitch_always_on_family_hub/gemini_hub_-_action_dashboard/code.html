@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gemini Hub - Action Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#8A2BE2", // Vibrant purple from user request
+              "background-light": "#f6f7f8",
+              "background-dark": "#12121B", // Deep navy from user request
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.25rem",
+                "lg": "0.75rem", // Slightly larger for premium feel
+                "xl": "1rem",
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-[#EAEAEA]">help</span>
+</div>
+<h2 class="text-[#EAEAEA] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Gemini Hub</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-[#EAEAEA] gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">history</span>
+</button>
+</div>
+</div>
+<div class="flex-grow flex flex-col p-4 space-y-6">
+<!-- Headline -->
+<h1 class="text-[#EAEAEA] tracking-tight text-[32px] font-bold leading-tight text-left pt-2">Describe what you want to create...</h1>
+<!-- Search Bar -->
+<div class="relative">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#EAEAEA] focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-black/20 focus:border-none h-full placeholder:text-[#92adc9]/70 px-4 text-base font-normal leading-normal" placeholder="e.g., a family poll widget" value=""/>
+</div>
+</label>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center size-10 rounded-lg bg-gradient-to-br from-primary to-[#FF00FF]">
+<span class="material-symbols-outlined text-white">auto_awesome</span>
+</button>
+</div>
+<!-- Section Header -->
+<h3 class="text-[#EAEAEA] text-lg font-bold leading-tight tracking-[-0.015em] pt-4">Or try one of these</h3>
+<!-- Carousel -->
+<div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden -mx-4 px-4">
+<div class="flex items-stretch gap-4">
+<div class="flex h-full flex-1 flex-col gap-3 rounded-lg min-w-40 bg-black/20 p-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col" data-alt="A vibrant illustration of a delicious looking pizza on a card" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAObBkzjM3lgjZFUI7R0TSdfpOGyA7bAeVf7M71zAPZHaHqPbWdEKd79W8vouqoESL4jKBxTii6mKC5X9Y4YN8rUu9Fzf7duteRR8YZX45XaJ3h-NqZLVr8TVgNdRtv6kpEq-UrT6h0hnRgSneyMbaiaci7ZAr-dJUwhudMNW232wuRlF2FYL39WpZca_--UUojOhD9rcYhfFOp3H6JGvzKhKFSHcl72DBhO00ZOBNTKeDJrKvr0IgADQOQbbMa-dEX2YlOP1W7HING');"></div>
+<div>
+<p class="text-[#EAEAEA] text-base font-medium leading-normal">Recipe Card</p>
+<p class="text-[#92adc9]/80 text-sm font-normal leading-normal">Generate a recipe card</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 rounded-lg min-w-40 bg-black/20 p-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col" data-alt="A colorful bar chart graphic representing poll results" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAiJ1Ql2xZiPZ-0Jvs-AhdpoCHf54Wos6o0Yad383ykwTV98WbXhRZbbxQxuezE3z9_mWZD8sijKzixovs1TAphgQBiJlsBf82XtwTy5q1DZQVJDz8f8HuZW9Zezz8V2HEgTU1d11j9FjTee-mAKmXuAkwusRTZWU3fxoi3h8_nzzv9MDt1rwqsYIjpeLnySCdnPGMZFu4oKm4LN1rnBBRERVG49LkOsWGHOipXYzI6efJalXH1J9_z6P2NM-w--1tuiT0jVRymlo2q');"></div>
+<div>
+<p class="text-[#EAEAEA] text-base font-medium leading-normal">Family Poll</p>
+<p class="text-[#92adc9]/80 text-sm font-normal leading-normal">Create a family poll</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 rounded-lg min-w-40 bg-black/20 p-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col" data-alt="A retro-style movie ticket stub with popcorn in the background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfp7yFDb7TxCuz4rOY8WGfFg3-QCsGrZ4R82byVxdVlz-jcbcWhdxIfy1Ak6TULhBLjnXv28iGHZUMhtwvQW9sT9TUK7i8lbIgKvOKbyy1COOCetJQOl71_aDrb4MxdFIZrpvLRVM8ppQXYbuQFsmAWhfqzEkS5AwFagofcQVDKsSWKMbyFFmr_KIDFT-3mT3jKg5NavtNPCRLtzAHkQOsNIH89FVQwSYfGM-BxzWUlrUv8GJCOmJh9hWn67vPaSPq4TKu7N8eHHrX');"></div>
+<div>
+<p class="text-[#EAEAEA] text-base font-medium leading-normal">Movie Ticket</p>
+<p class="text-[#92adc9]/80 text-sm font-normal leading-normal">Design a movie ticket</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 rounded-lg min-w-40 bg-black/20 p-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col" data-alt="An organized weekly planner with healthy food items around it" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwo-o0w-5DD9sfdjmACX9NtQK0Ui2pLoy6-_m-B6xIY2T4eonY5oIzVdhUT_eSsKBI4pIUEVTIwl_UiZp283QaOopH4HFcOAnH4AxHeI5iJFZ8UBS_2gWJoNgaQ0CCSLSZ_bujD86EMfZQGcn_ocm10PGHl8OaCQp1DcIedWZZox390yV_NVCS147zlYlreRnx2eLrjmsONPX66zS77ge3cBj4hEoXnvVWVW5lenSkLKTVa43Hno-7lJnvr1D7Hz0DiWcpw2-DuSnm');"></div>
+<div>
+<p class="text-[#EAEAEA] text-base font-medium leading-normal">Meal Planner</p>
+<p class="text-[#92adc9]/80 text-sm font-normal leading-normal">Make a meal planner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Generated Content Modal -->
+<div class="fixed inset-0 bg-background-dark/50 backdrop-blur-lg z-20 flex items-end">
+<div class="bg-black/40 w-full rounded-t-xl border-t border-white/10 p-4 flex flex-col gap-6">
+<!-- Modal Header -->
+<div class="flex items-center justify-between">
+<h3 class="text-[#EAEAEA] text-lg font-bold">Generated Result</h3>
+<button class="text-[#92adc9]/80">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Generated Content -->
+<div class="bg-zinc-800/50 rounded-lg p-4">
+<div class="w-full rounded-lg bg-white p-4 flex flex-col gap-4">
+<div class="w-full h-32 bg-gray-200 rounded-md" data-alt="Placeholder for a generated image, showing a light gray rectangle."></div>
+<div class="flex flex-col gap-1">
+<h4 class="text-xl font-bold text-gray-800">Generated Title</h4>
+<p class="text-gray-600">This is a preview of the generated content. It could be a recipe, a poll, or any other widget you described.</p>
+</div>
+<button class="bg-blue-500 text-white font-bold py-2 px-4 rounded-md w-full">Action Button</button>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-3">
+<button class="w-full text-center rounded-lg bg-gradient-to-br from-primary to-[#FF00FF] p-4 text-base font-bold text-white">Add to Hub</button>
+<div class="grid grid-cols-2 gap-3">
+<button class="w-full text-center rounded-lg bg-[#4FC3F7]/20 p-3 text-sm font-medium text-[#4FC3F7]">Save for Later</button>
+<button class="w-full text-center rounded-lg bg-white/10 p-3 text-sm font-medium text-white">Regenerate</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

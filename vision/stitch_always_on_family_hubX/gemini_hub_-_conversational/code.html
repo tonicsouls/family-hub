@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gemini Hub - Conversational</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2b8cee",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col h-screen max-w-md mx-auto">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center justify-between p-4 bg-background-light dark:bg-background-dark border-b border-white/10">
+<div class="flex items-center justify-center size-10 shrink-0">
+<span class="text-white material-symbols-outlined">hub</span>
+</div>
+<h1 class="text-lg font-bold leading-tight tracking-tight text-gray-900 dark:text-white">Gemini Hub</h1>
+<div class="flex items-center justify-center size-10 shrink-0">
+<span class="text-white material-symbols-outlined">more_vert</span>
+</div>
+</div>
+<!-- Conversation Transcript -->
+<div class="flex-1 overflow-y-auto p-4 space-y-6">
+<!-- Gemini Welcome Message -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 h-8 shrink-0" data-alt="Gemini AI avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8WglTOs5u6W_bfMasC84cREVlvXNbNM6pJnmH57JBu79uAoXco-fHm4PqzhUdA4lWwrXOxIp0G33IWbnwbm1PgEq_pSbc_FQvt7msUPHmPvbD3HxQ5P16-k_1mVScMvuF6rUfOpUAVARQ1wYIaCC-b3YYE2jH9FsBZKsHzdtIrG0sFlITEp-WdY0uirShttSDjygF3gnFsGKdiv_cWWAQ2YhatvsKqBx39SQnFq8DN-k8ZYBh2pmDsTQTiQVo4SgrnaO-PSP5GMe1");'></div>
+<div class="flex flex-col flex-1 gap-1.5 items-start">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Gemini</p>
+<div class="flex max-w-xs p-3 text-white rounded-lg rounded-bl-none bg-gray-700/50 dark:bg-gray-800">
+<p class="text-base font-normal leading-normal">Hello! I'm Gemini. What can we create today? Try asking me to 'make a birthday card' or 'design a simple photo gallery'.</p>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-end justify-end gap-3">
+<div class="flex flex-col flex-1 gap-1.5 items-end">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400 text-right">You</p>
+<div class="flex max-w-xs p-3 text-white rounded-lg rounded-br-none bg-primary">
+<p class="text-base font-normal leading-normal">Create a button that says 'Learn More' and turns green when you hover over it.</p>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 h-8 shrink-0" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtb5n5bLKYO81sntco04g0HGhY9h4DmNtWAS0PKLsvlE5PXqEtIh71y7lhmu0bVGWyIVotr6gwCD2kZ9OjLkPsJZ0YMDEuU4E-687D_WqZYvsAw1CLIaUviFepLXI0MdCRL-nAb3CTrlxi3Lh9Z6JdvAWBInjo_7gMfScTGgsWTc1zvH2DlR9JVg8oLrA8OX-ngByTCF1rBT4v9wYfUEOHKxFpeMEzTrpQtWB3_q99pd04Qhee17N_GkzIyrlpuJhttvmmU8zJbHvO");'></div>
+</div>
+<!-- Gemini Response with Code -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 h-8 shrink-0" data-alt="Gemini AI avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDOYO2r1IvzJytLfIHX0Eo9gocziftH2ls5KlZWtkmVgxPTeiChiBNU-klVqE1C13mhHEdzT-CktMo0QAbyiAaZ_WevfGS9UvQiGwZEMJdxbkVuJK4hHu744dvtvc-8rSShZXrzXQrtCAssrrOFFSIPxpein5-Yb4TeMDoCBWy5l3qt_oigtC4id3a48QGGNOi3elhpEPXlAK-oTBSfkILXNAnkYBa-2yLz6GmOdm7ioDsA8g94hvJ2GpyBxFsoE-hKSlSNKFlx_th9");'></div>
+<div class="flex flex-col flex-1 gap-1.5 items-start">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Gemini</p>
+<div class="flex max-w-xs p-3 text-white rounded-lg rounded-bl-none bg-gray-700/50 dark:bg-gray-800">
+<p class="text-base font-normal leading-normal">Sure, here is the HTML for that button. You can render it to see it in action.</p>
+</div>
+<!-- Code Snippet Block -->
+<div class="w-full max-w-xs mt-2 overflow-hidden border border-gray-700 rounded-lg">
+<div class="flex items-center justify-between p-2 px-3 text-xs bg-gray-900 text-gray-400">
+<span>HTML Snippet</span>
+<button class="flex items-center gap-1.5 hover:text-white">
+<span class="text-sm material-symbols-outlined">content_copy</span>
+                                Copy
+                            </button>
+</div>
+<div class="p-3 bg-gray-800">
+<pre class="text-sm text-gray-300 whitespace-pre-wrap"><code class="font-mono">&lt;style&gt;
+.custom-btn {
+  background-color: #2b8cee;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.custom-btn:hover {
+  background-color: #22c55e;
+}
+&lt;/style&gt;
+&lt;button class="custom-btn"&gt;
+  Learn More
+&lt;/button&gt;</code></pre>
+</div>
+</div>
+<!-- Render Action Button -->
+<button class="flex items-center justify-center w-full max-w-xs gap-2 px-4 py-2 mt-2 text-sm font-semibold text-white transition-colors border border-transparent rounded-lg bg-primary hover:bg-primary/90">
+<span class="material-symbols-outlined">play_circle</span>
+                        Render Code
+                    </button>
+</div>
+</div>
+<!-- Rendered Output -->
+<div class="w-full p-4 border border-gray-700 rounded-lg bg-gray-800/50">
+<div class="flex items-center justify-between pb-3 mb-3 border-b border-gray-700">
+<h3 class="text-sm font-semibold text-white">Rendered Output</h3>
+<button class="text-gray-400 hover:text-white">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex items-center justify-center h-24">
+<!-- This is a basic rendering of the button from the code above -->
+<style>
+                        .custom-btn-demo { background-color: #2b8cee; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; transition: background-color 0.3s; }
+                        .custom-btn-demo:hover { background-color: #22c55e; }
+                     </style>
+<button class="custom-btn-demo">Learn More</button>
+</div>
+</div>
+</div>
+<!-- Chat Input Field -->
+<div class="sticky bottom-0 z-10 p-4 bg-background-light dark:bg-background-dark border-t border-white/10">
+<div class="flex items-center gap-2">
+<input class="flex-1 w-full px-4 py-2 text-white bg-gray-700/50 dark:bg-gray-800 border border-gray-600 rounded-full focus:ring-primary focus:border-primary placeholder:text-gray-400" placeholder="Type your message..." type="text"/>
+<button class="flex items-center justify-center text-white rounded-full size-10 bg-primary shrink-0 hover:bg-primary/90">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home Hub Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .material-symbols-outlined.fill {
+        font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Main Content -->
+<main class="flex-1 pb-28">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pt-6 pb-2 sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User's profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYbsbcThahJlsknRENkS70y6mJlkRfQGv4gt0kjb2BktJ7EQbGikQS9x8P4ln5Ky9XPO6FZ5xzhKVuWf84kXZ1tRvdHcTFeDUBJniMHu6jDBtluWRWS2XJEKKBehRZv7WGHzykiD5J7N9R0qm1XXDZzVDJNmWZ7Gx6QfghhA6glAbIphPp3S9yr_MeLAQc0T1LG7LkaEKXkPQZ5jaYHQ_Q5P2Cl-PEiG0-63WF4yRLT1n7YQ2qxBTLZwP5DNBNHQE0dlVlTOvtjSGe");'></div>
+</div>
+<h2 class="flex-1 text-lg font-bold leading-tight tracking-[-0.015em] text-stone-900 dark:text-white">Good morning, Alex</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="relative flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-stone-600 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">notifications</span>
+<div class="absolute top-2.5 right-2.5 size-2.5 rounded-full bg-primary border-2 border-background-light dark:border-background-dark"></div>
+</button>
+</div>
+</div>
+<!-- Image Grid -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4">
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Abstract gradient for Chat card" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCDQuiYZqm8pR9wtz3JvTuLE2pGlUaIkFvbRCB5cn5K8Pv2IJpt5lki_mmqpP_5x8M1hD1DZhZQ9nifUqyadF49_aKsbq3MMbMxo0Wk1_WOtVyOGTAjP38vb-9tcrpAuUTVVGqByHioVy5xCWL8xgBUnBVkQnkPrFR5AFCPvfybtkQZ3i4uRvns2XDhK0-R2i0zUw0O2U0lH9zHTORaJTrU_xyhEaB5AmcZo3pKhTmmr1an0RAreTBolLAQ-KaCRTcrR_9d1Nj7u3KW");'></div>
+<div>
+<p class="text-base font-medium leading-normal text-stone-900 dark:text-white">Chat</p>
+<p class="text-sm font-normal leading-normal text-stone-500 dark:text-stone-400">3 new messages in 'Family Chat'</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Abstract gradient for Games card" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkXy5ZlwTNpsL0KBMkjA1u5TND8bbN6oo_C5V3guZionvuorkmkZw-4Z57dtvI4Pnl3mIBkoAgq8vvc9_4m-Oa7lD7ZAU_R1lbWoXCIM3hUn_cIHxoMaSD4UGuWH9QQAvaL6h0NK3auPcKNg4d3YVyUu6Ar55shkIm5hnptIH4i6WXJJoN1bOWowxYLRWKJeqs_1nW1oq-y2jrHLhBgc0_KZU7eFoh2Ba_-ayYQgOIFw7K58FG6ZMP-kDyoYx545e7A2sD-l6DHwdY");'></div>
+<div>
+<p class="text-base font-medium leading-normal text-stone-900 dark:text-white">Games</p>
+<p class="text-sm font-normal leading-normal text-stone-500 dark:text-stone-400">Your turn in Scrabble with Dad</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Abstract gradient for Calendar card" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBYlBO8g46_U0dzcGLG3ipD97UYVWMCgUu7KzJlaBTzBcTAmzfltl6i9S0_qRSc40pEImyun3SFgVFmqj_0R1sgAxm6jHx9sBfSndDq5DbRqXM3DndnsNY7OrRnu_SCxeAB5Kdia1qwSpoJCRE1fiVnfjWLUsTkkLGNk-vSYWzB-gazuWEK0IX5ZrKVmjkWh7d9LHMweCjn7T5gq2bKcBeOuIcn-FG2DupoMifNgXGQVxpfJrF1DjUv_R_UQL0VFke07nNB9OkclmEJ");'></div>
+<div>
+<p class="text-base font-medium leading-normal text-stone-900 dark:text-white">Calendar</p>
+<p class="text-sm font-normal leading-normal text-stone-500 dark:text-stone-400">Soccer Practice at 5 PM</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Abstract gradient for To-Do List card" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCe52Jvm24-xRMmrbfjNsPDZllY0wdA05BZWDPtFfLj_tGVshCMqeS4DnbypIJ506eHQ8gBKcDka8J8yoRq7C9UUI2ZVUZL95H07EkMuDa32LAwhwb2pm-7sArF0qTnMPA8KoygYxL2PlIA32NoN41bmA4tCISmGCKNQBEUkz1_JH119ednAqYiyg9f0hjXb0xWHcXMc2ISO4WLkMgG6nM9s6V6wpRvIraJ36RHF5A0O0UV8cEWmVuF2jSrxk1J_o1ebd6BGdRlrMK_");'></div>
+<div>
+<p class="text-base font-medium leading-normal text-stone-900 dark:text-white">To-Do List</p>
+<p class="text-sm font-normal leading-normal text-stone-500 dark:text-stone-400">3 high-priority tasks</p>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB -->
+<div class="fixed bottom-24 right-4 z-20">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 bg-primary text-background-dark shadow-lg shadow-primary/30 text-base font-bold leading-normal tracking-[0.015em] min-w-0 gap-3 pl-4 pr-5">
+<span class="material-symbols-outlined">add</span>
+<span class="truncate">New Action</span>
+</button>
+</div>
+<!-- Bottom Nav Bar -->
+<footer class="fixed bottom-0 left-0 right-0 z-10">
+<div class="flex gap-2 border-t border-stone-200/80 dark:border-white/10 bg-background-light/80 dark:bg-black/50 backdrop-blur-lg px-4 pb-3 pt-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined fill">grid_view</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-stone-500 dark:text-stone-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">chat_bubble</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Chat</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-stone-500 dark:text-stone-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">stadia_controller</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Games</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-stone-500 dark:text-stone-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">group</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Family</p>
+</a>
+</div>
+</footer>
+</div>
+</body></html>

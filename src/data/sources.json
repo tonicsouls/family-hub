@@ -1,0 +1,662 @@
+{
+    "lastUpdated": "2025-12-05",
+    "totalSources": 85,
+    "categories": {
+        "isaac": {
+            "name": "Isaac's Learning Hub",
+            "ageGroup": "7-8 years",
+            "tiers": {
+                "tier1_daily": {
+                    "name": "Daily Feeds & Simple Facts",
+                    "description": "High-refresh sources for daily digests and reading practice",
+                    "sources": [
+                        {
+                            "id": "I-N-01",
+                            "topic": "Pokémon Trading Card Game News",
+                            "url": "https://www.pokemon.com/us/pokemon-tcg/news",
+                            "notes": "Official source for TCG updates. Excellent for simple reading.",
+                            "category": "gaming"
+                        },
+                        {
+                            "id": "I-N-02",
+                            "topic": "Official Pokémon Animated Series",
+                            "url": "https://www.pokemon.com/us/animation/",
+                            "notes": "Links to latest episodes and trailers",
+                            "category": "entertainment"
+                        },
+                        {
+                            "id": "I-N-03",
+                            "topic": "NASA Kids' Club - News",
+                            "url": "https://www.nasa.gov/learning-resources/nasa-kids-club/",
+                            "notes": "Excellent, simple, and trusted source for space news",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-N-04",
+                            "topic": "Lego Life Magazine",
+                            "url": "https://www.lego.com/en-us/kids/life/magazine",
+                            "notes": "High-quality, engaging visuals for LEGO updates and build ideas",
+                            "category": "creativity"
+                        },
+                        {
+                            "id": "I-N-05",
+                            "topic": "Simple Science News for Kids",
+                            "url": "https://scijinks.gov/",
+                            "notes": "NOAA's site for fun, kid-safe facts on weather and science",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-N-06",
+                            "topic": "Children's Technology Review",
+                            "url": "https://childrenstech.com/",
+                            "notes": "Reviews of educational apps and games",
+                            "category": "technology"
+                        },
+                        {
+                            "id": "I-N-07",
+                            "topic": "National Geographic Kids",
+                            "url": "https://kids.nationalgeographic.com/",
+                            "notes": "General interest, simple facts, and high-quality photography",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-N-09",
+                            "topic": "Fun Science Facts for Kids",
+                            "url": "https://www.sciencekids.co.nz/sciencefacts.html",
+                            "notes": "A vast list of simple, pull-quote facts",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-N-10",
+                            "topic": "Astronomy Magazine for Beginners",
+                            "url": "https://astronomy.com/for-beginners",
+                            "notes": "Simple introductory articles on astronomy",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-N-11",
+                            "topic": "NASA JPL Kids Updates",
+                            "url": "https://www.jpl.nasa.gov/edu/learn/kids/",
+                            "notes": "Simple facts and current mission news",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-N-12",
+                            "topic": "Britannica Kids - Space Exploration",
+                            "url": "https://kids.britannica.com/kids/article/space-exploration/353794",
+                            "notes": "Simplified historical facts about space travel",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-N-13",
+                            "topic": "Fun Space Mission Facts",
+                            "url": "https://www.learningresources.co.uk/blog/space-facts-for-kids/",
+                            "notes": "Easy-to-digest info on probes and rovers",
+                            "category": "science"
+                        }
+                    ]
+                },
+                "tier2_interactive": {
+                    "name": "Active Skill Builders & Challenges",
+                    "description": "Interactive content requiring engagement with external tools",
+                    "sources": [
+                        {
+                            "id": "I-S-03",
+                            "topic": "Interactive Solar System Tour",
+                            "url": "https://solarsystem.nasa.gov/solar-system/our-solar-system/overview/",
+                            "notes": "NASA's interactive overview",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-S-06",
+                            "topic": "LEGO Instructions Database",
+                            "url": "https://www.lego.com/en-us/service/buildinginstructions/",
+                            "notes": "Random LEGO set blueprints for inspiration",
+                            "category": "creativity"
+                        },
+                        {
+                            "id": "I-S-07",
+                            "topic": "Simple Machines Guide",
+                            "url": "https://www.exploratorium.edu/snacks/simple-machines",
+                            "notes": "Interactive demos for Rube Goldberg inspiration",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-S-08",
+                            "topic": "Pokémon Type Matchup Quiz",
+                            "url": "https://www.serebii.net/pokedex-swsh/",
+                            "notes": "Database for AI-driven quizzes",
+                            "category": "gaming"
+                        },
+                        {
+                            "id": "I-S-09",
+                            "topic": "Constellation Spotting Guide",
+                            "url": "https://stardate.org/nightsky/constellations",
+                            "notes": "Current season's constellations",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-S-10",
+                            "topic": "Draw a Pokémon Challenge",
+                            "url": "https://pokemondb.net/pokedex/random",
+                            "notes": "Random Pokémon generator to inspire drawing",
+                            "category": "creativity"
+                        },
+                        {
+                            "id": "I-S-11",
+                            "topic": "LEGO Mech Garchomp MOC",
+                            "url": "https://www.youtube.com/watch?v=mBey7fGYeQ0",
+                            "notes": "High-level MOC inspiration",
+                            "category": "creativity"
+                        },
+                        {
+                            "id": "I-S-12",
+                            "topic": "LEGO Metagross MOC Tutorial",
+                            "url": "https://www.youtube.com/watch?v=a5ULqljn2fM",
+                            "notes": "Step-by-step LEGO MOC video tutorial",
+                            "category": "creativity"
+                        },
+                        {
+                            "id": "I-S-13",
+                            "topic": "Pokémon LEGO MOC Compilation",
+                            "url": "https://www.youtube.com/watch?v=oimxS6KPAeU",
+                            "notes": "Inspiration video for creative MOCs",
+                            "category": "creativity"
+                        },
+                        {
+                            "id": "I-S-16",
+                            "topic": "NASA Artemis Missions",
+                            "url": "https://www.nasa.gov/general/artemis/",
+                            "notes": "Simple updates on current Moon missions",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-S-17",
+                            "topic": "NASA Mars Rover Updates",
+                            "url": "https://mars.nasa.gov/msl/home/",
+                            "notes": "Fun facts and pictures from rovers",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-S-18",
+                            "topic": "ISS Live Camera",
+                            "url": "https://www.ustream.tv/channel/live-iss-stream",
+                            "notes": "Real-time visual content from space",
+                            "category": "science"
+                        },
+                        {
+                            "id": "I-S-19",
+                            "topic": "LEGO Ideas Submissions",
+                            "url": "https://ideas.lego.com/discover#recent",
+                            "notes": "Community inspiration for advanced builds",
+                            "category": "creativity"
+                        }
+                    ]
+                }
+            }
+        },
+        "nigel": {
+            "name": "Nigel's Tech & History Hub",
+            "ageGroup": "Teen/Advanced",
+            "tiers": {
+                "tier1_daily": {
+                    "name": "News & Technical Updates",
+                    "description": "STEM, Code, and Cybersecurity daily feeds",
+                    "sources": [
+                        {
+                            "id": "N-N-01",
+                            "topic": "The Hacker News",
+                            "url": "https://thehackernews.com/",
+                            "notes": "High-frequency cybersecurity updates",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-N-02",
+                            "topic": "Bleeping Computer",
+                            "url": "https://www.bleepingcomputer.com/",
+                            "notes": "Focus on vulnerabilities and software updates",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-N-03",
+                            "topic": "IEEE Spectrum Robotics",
+                            "url": "https://spectrum.ieee.org/robotics",
+                            "notes": "Professional news on robotics and engineering",
+                            "category": "technology"
+                        },
+                        {
+                            "id": "N-N-04",
+                            "topic": "Google AI Blog",
+                            "url": "https://ai.googleblog.com/",
+                            "notes": "Essential for Vibe Code, Gemini, and LLM updates",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-N-05",
+                            "topic": "Unity Blog (Game Dev)",
+                            "url": "https://blog.unity.com/",
+                            "notes": "News on game engine features and development trends",
+                            "category": "gamedev"
+                        },
+                        {
+                            "id": "N-N-06",
+                            "topic": "Unreal Engine News",
+                            "url": "https://www.unrealengine.com/en-US/news",
+                            "notes": "Updates relevant to environment creation projects",
+                            "category": "gamedev"
+                        },
+                        {
+                            "id": "N-N-07",
+                            "topic": "Ars Technica - Tech Section",
+                            "url": "https://arstechnica.com/information-technology/",
+                            "notes": "Deep-dive tech analysis",
+                            "category": "technology"
+                        },
+                        {
+                            "id": "N-N-08",
+                            "topic": "Khan Academy: Computer Science",
+                            "url": "https://www.khanacademy.org/computing",
+                            "notes": "Foundational CS concepts",
+                            "category": "programming"
+                        },
+                        {
+                            "id": "N-N-09",
+                            "topic": "Stack Overflow - Hot Questions",
+                            "url": "https://stackoverflow.com/questions?tab=hot",
+                            "notes": "Real-time developer questions",
+                            "category": "programming"
+                        },
+                        {
+                            "id": "N-N-10",
+                            "topic": "Dark Reading - Cybersecurity",
+                            "url": "https://www.darkreading.com/",
+                            "notes": "Professional analysis of threats and defenses",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-N-11",
+                            "topic": "LangChain Documentation",
+                            "url": "https://www.langchain.com/",
+                            "notes": "Core framework for building LLM applications",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-N-12",
+                            "topic": "LlamaIndex Documentation",
+                            "url": "https://docs.llamaindex.ai/en/stable/",
+                            "notes": "Framework for connecting LLMs to external data (RAG)",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-N-13",
+                            "topic": "Hugging Face Transformers",
+                            "url": "https://huggingface.co/docs/transformers/index",
+                            "notes": "Platform for pre-trained models",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-N-14",
+                            "topic": "TensorFlow Guides",
+                            "url": "https://www.tensorflow.org/guide",
+                            "notes": "Google's open-source ML framework documentation",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-N-15",
+                            "topic": "PyTorch Tutorials",
+                            "url": "https://pytorch.org/tutorials/",
+                            "notes": "Open-source ML library, beginner-friendly",
+                            "category": "ai"
+                        }
+                    ]
+                },
+                "tier2_interactive": {
+                    "name": "Advanced Skill Challenges",
+                    "description": "Hands-on cybersecurity, coding, and 3D development",
+                    "sources": [
+                        {
+                            "id": "N-S-01",
+                            "topic": "Intro to Reverse Engineering",
+                            "url": "https://www.youtube.com/watch?v=s5FzU_P1i9Y",
+                            "notes": "Beginner video on ethical hacking concepts",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-S-02",
+                            "topic": "TryHackMe Platform",
+                            "url": "https://tryhackme.com/",
+                            "notes": "Beginner-friendly cybersecurity platform",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-S-03",
+                            "topic": "Hack The Box - Academy",
+                            "url": "https://academy.hackthebox.com/",
+                            "notes": "Structured learning paths for cybersecurity",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-S-04",
+                            "topic": "Python for Everybody",
+                            "url": "https://www.py4e.com/lessons",
+                            "notes": "Excellent free resource for Python",
+                            "category": "programming"
+                        },
+                        {
+                            "id": "N-S-05",
+                            "topic": "Beginner Blender 3D Tutorial",
+                            "url": "https://www.blender.org/support/tutorials/",
+                            "notes": "Creating custom models for game environments",
+                            "category": "3d"
+                        },
+                        {
+                            "id": "N-S-06",
+                            "topic": "Roman Concrete Recipe Analysis",
+                            "url": "https://www.smithsonianmag.com/history/the-secrets-of-roman-concrete-180970347/",
+                            "notes": "Engineering deep-dive",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-S-07",
+                            "topic": "Crash Course History - Rome/Byzantium",
+                            "url": "https://thecrashcourse.com/courses/history",
+                            "notes": "Quick, high-level overview video series",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-S-08",
+                            "topic": "The Roman Agora 3D Model",
+                            "url": "https://sketchfab.com/models/roman-agora",
+                            "notes": "Interactive 3D model for architectural study",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-S-09",
+                            "topic": "Introductory Quantum Physics",
+                            "url": "https://www.youtube.com/watch?v=fwXqRkFmeM0",
+                            "notes": "MIT OpenCourseWare: Physics",
+                            "category": "science"
+                        },
+                        {
+                            "id": "N-S-10",
+                            "topic": "Vibe Code (Gemini API)",
+                            "url": "https://ai.google.dev/docs/guides",
+                            "notes": "Official developer guides for Gemini API",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-S-11",
+                            "topic": "Deep Dive into Hacking",
+                            "url": "https://coderedpro.com/products/deep-dive-into-hacking-and-pentesting",
+                            "notes": "Tools and methodologies (Kali Linux, Nmap)",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-S-12",
+                            "topic": "Certified Ethical Hacker Guide",
+                            "url": "https://cybersecurityguide.org/resources/ethical-hacker/",
+                            "notes": "Blueprint for skills and career path",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-S-13",
+                            "topic": "Nmap Network Scanning Tutorial",
+                            "url": "https://nmap.org/book/man.html",
+                            "notes": "Official documentation for essential hacking tool",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-S-14",
+                            "topic": "Metasploit Framework Guide",
+                            "url": "https://www.metasploit.com/get-started",
+                            "notes": "Core tool for exploitation and vulnerability assessment",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-S-15",
+                            "topic": "BASH Scripting for Automation",
+                            "url": "https://www.shellscript.sh/",
+                            "notes": "Essential skill for automating security tasks",
+                            "category": "programming"
+                        }
+                    ]
+                },
+                "tier3_deepdive": {
+                    "name": "Long-Form Research & Projects",
+                    "description": "Dedicated weekly or weekend projects for deep focus",
+                    "sources": [
+                        {
+                            "id": "N-D-01",
+                            "topic": "The Pantheon Dome Analysis",
+                            "url": "https://smarthistory.org/the-pantheon/",
+                            "type": "Video Essay",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-D-02",
+                            "topic": "Hagia Sophia Construction",
+                            "url": "https://www.khanacademy.org/humanities/medieval-world/early-medieval-art/constantinople-byzantium/v/hagia-sophia",
+                            "type": "Video Lecture",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-D-03",
+                            "topic": "Roman Aqueduct Engineering",
+                            "url": "https://www.history.com/news/what-romans-invented",
+                            "type": "Article",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-D-04",
+                            "topic": "Richard Feynman Biography",
+                            "url": "https://www.feynman.com/",
+                            "type": "Resource Hub",
+                            "category": "science"
+                        },
+                        {
+                            "id": "N-D-05",
+                            "topic": "Richard Feynman Lectures",
+                            "url": "https://www.youtube.com/watch?v=v3pYQqx5b30",
+                            "type": "Full Lecture Series",
+                            "category": "science"
+                        },
+                        {
+                            "id": "N-D-06",
+                            "topic": "Quantum Mechanics Simplified",
+                            "url": "https://www.pbs.org/wgbh/nova/article/quantum-physics-for-beginners/",
+                            "type": "PBS Article",
+                            "category": "science"
+                        },
+                        {
+                            "id": "N-D-07",
+                            "topic": "Special Relativity Basics",
+                            "url": "https://www.einstein-online.info/en/spotlight/special-relativity/",
+                            "type": "Explainer",
+                            "category": "science"
+                        },
+                        {
+                            "id": "N-D-08",
+                            "topic": "Cryptography 101",
+                            "url": "https://www.coursera.org/learn/cryptography",
+                            "type": "Free Course",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-D-09",
+                            "topic": "Web Application Security Guide",
+                            "url": "https://owasp.org/www-project-top-ten/",
+                            "type": "Technical Standard",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-D-10",
+                            "topic": "Game Design Principles",
+                            "url": "https://www.gamasutra.com/view/news/",
+                            "type": "Industry Articles",
+                            "category": "gamedev"
+                        },
+                        {
+                            "id": "N-D-11",
+                            "topic": "Renaissance Art & Science",
+                            "url": "https://www.metmuseum.org/toah/hd/rena/hd_rena.htm",
+                            "type": "Museum Resource",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-D-12",
+                            "topic": "Leonardo da Vinci's Inventions",
+                            "url": "https://www.leonardodavinci.net/",
+                            "type": "Comprehensive Resource",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-D-13",
+                            "topic": "Punic Wars Overview",
+                            "url": "https://www.worldhistory.org/punic_wars/",
+                            "type": "Academic Summary",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-D-14",
+                            "topic": "Fall of the Roman Republic",
+                            "url": "https://www.youtube.com/watch?v=FU9p7n3_9Kk",
+                            "type": "Documentary Clip",
+                            "category": "history"
+                        },
+                        {
+                            "id": "N-D-15",
+                            "topic": "Simulation Hypothesis Debate",
+                            "url": "https://www.youtube.com/watch?v=wgSg974dZ8w",
+                            "type": "Deep Philosophical Video",
+                            "category": "science"
+                        },
+                        {
+                            "id": "N-D-16",
+                            "topic": "CTF Time (Capture The Flag)",
+                            "url": "https://ctftime.org/",
+                            "type": "Competition Calendar",
+                            "category": "cybersecurity"
+                        },
+                        {
+                            "id": "N-D-17",
+                            "topic": "The History of Robotics",
+                            "url": "https://www.robotics.org/news/",
+                            "type": "Industry News",
+                            "category": "technology"
+                        },
+                        {
+                            "id": "N-D-18",
+                            "topic": "Unreal Engine 5 Documentation",
+                            "url": "https://docs.unrealengine.com/5.0/en-US/",
+                            "type": "Official Docs",
+                            "category": "gamedev"
+                        },
+                        {
+                            "id": "N-D-19",
+                            "topic": "IBM WatsonX AI Guide",
+                            "url": "https://www.ibm.com/watsonx/",
+                            "type": "Enterprise AI",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-D-20",
+                            "topic": "Tech Ethics & AI Policy",
+                            "url": "https://www.brookings.edu/topic/artificial-intelligence/",
+                            "type": "Policy Think Tank",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-D-21",
+                            "topic": "LangChain for LLM Development",
+                            "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
+                            "type": "DeepLearning.AI Course",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-D-22",
+                            "topic": "Haystack LLM Framework",
+                            "url": "https://haystack.deepset.ai/",
+                            "type": "Open-source RAG/Search",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-D-23",
+                            "topic": "Dify Open-Source LLMOps",
+                            "url": "https://dify.ai/",
+                            "type": "AI App Platform",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-D-24",
+                            "topic": "VLLM for LLM Optimization",
+                            "url": "https://vllm.ai/",
+                            "type": "Advanced LLM Inference",
+                            "category": "ai"
+                        },
+                        {
+                            "id": "N-D-25",
+                            "topic": "Unstructured (Data Pre-processing)",
+                            "url": "https://unstructured.io/",
+                            "type": "Data Cleaning Tool",
+                            "category": "ai"
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "categoryMeta": {
+        "gaming": {
+            "icon": "🎮",
+            "color": "#FF6B6B"
+        },
+        "entertainment": {
+            "icon": "🎬",
+            "color": "#4ECDC4"
+        },
+        "science": {
+            "icon": "🔬",
+            "color": "#45B7D1"
+        },
+        "creativity": {
+            "icon": "🎨",
+            "color": "#96CEB4"
+        },
+        "technology": {
+            "icon": "💻",
+            "color": "#9B59B6"
+        },
+        "reading": {
+            "icon": "📚",
+            "color": "#F39C12"
+        },
+        "chess": {
+            "icon": "♟️",
+            "color": "#2C3E50"
+        },
+        "cybersecurity": {
+            "icon": "🔒",
+            "color": "#E74C3C"
+        },
+        "ai": {
+            "icon": "🤖",
+            "color": "#3498DB"
+        },
+        "gamedev": {
+            "icon": "🎯",
+            "color": "#1ABC9C"
+        },
+        "programming": {
+            "icon": "⌨️",
+            "color": "#8E44AD"
+        },
+        "history": {
+            "icon": "🏛️",
+            "color": "#D4AC0D"
+        },
+        "3d": {
+            "icon": "🧊",
+            "color": "#E67E22"
+        }
+    }
+}

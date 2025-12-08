@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gemini Hub (Code Editor Variant 1 of 3)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "code-bg": "#1e1e1e",
+              "gemini-blue": "#89b4f8",
+              "gemini-purple": "#d7aefb",
+              "gemini-green": "#a3e9a4",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "mono": ["Fira Code", "monospace"],
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full">
+<aside class="flex h-screen w-64 flex-col bg-[#111418] p-4 sticky top-0">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 px-3 py-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Family avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCukw9MCHi4yoMEP-eTOWtM7UwENlSXZYnCz4-iwNssR88RqHFXWQG7gUfvmQ5N5EfwmsMarPnGB6x2UZu7cv2WBMSrjCsogGrpMgkTaxYw3rKcHh7f02ZIsjaVYUF78WVgQ11V98GRd_-Nr5wbmuqWDbZBLb4pMdueYrggIYaaxholVJthsPpEehJHmUoYI3W5KreexG7LDrFvQ7LTRO8M0cO8HjJn63GRy9q45G506BzC1lSgrLbi1srzy5ft77up-mMHzAnbrhw");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">The Miller Family</h1>
+<p class="text-[#9dabb9] text-sm font-normal leading-normal">Online</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">stadia_controller</span>
+<p class="text-sm font-medium leading-normal">Gaming Hub</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">forum</span>
+<p class="text-sm font-medium leading-normal">Family Chat</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">build</span>
+<p class="text-sm font-medium leading-normal">Management</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<p class="text-sm font-medium leading-normal">Gemini Hub</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white" href="#">
+<span class="material-symbols-outlined">help</span>
+<p class="text-sm font-medium leading-normal">Help &amp; Support</p>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-8">
+<div class="flex flex-col h-full max-h-[calc(100vh-4rem)]">
+<div class="mb-6">
+<div class="flex flex-wrap justify-between gap-3">
+<div class="flex flex-col gap-2">
+<h1 class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Gemini Hub</h1>
+<p class="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">
+                    Generate and preview HTML interfaces with the power of Gemini.
+                </p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-2 rounded-lg bg-gray-200 dark:bg-gray-700 px-4 py-2 text-sm font-semibold text-gray-900 dark:text-white transition-colors hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined !text-xl">history</span>
+<span>History</span>
+</button>
+<button class="flex items-center gap-2 rounded-lg bg-primary py-2 px-4 text-sm font-semibold text-white transition-opacity hover:opacity-90">
+<span class="material-symbols-outlined !text-xl">save</span>
+<span>Save to Project</span>
+</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-6 flex-1 min-h-0">
+<div class="col-span-8 flex flex-col gap-6">
+<div class="flex-1 flex flex-col bg-code-bg rounded-xl overflow-hidden border border-gray-700">
+<div class="flex items-center justify-between bg-[#2a2a2e] px-4 py-2 border-b border-gray-700">
+<p class="text-sm text-gray-300 font-medium">index.html</p>
+<div class="flex items-center gap-2">
+<button class="text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined !text-lg">content_copy</span>
+</button>
+<button class="text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined !text-lg">download</span>
+</button>
+</div>
+</div>
+<div class="p-4 overflow-auto font-mono text-sm text-gray-300">
+<pre><code><span class="text-gray-500">&lt;!DOCTYPE html&gt;</span>
+<span class="text-gray-500">&lt;html</span> <span class="text-gemini-purple">lang=</span><span class="text-gemini-green">"en"</span><span class="text-gray-500">&gt;</span>
+<span class="text-gray-500">&lt;head&gt;</span>
+  <span class="text-gray-500">&lt;meta</span> <span class="text-gemini-purple">charset=</span><span class="text-gemini-green">"UTF-8"</span><span class="text-gray-500">&gt;</span>
+  <span class="text-gray-500">&lt;meta</span> <span class="text-gemini-purple">name=</span><span class="text-gemini-green">"viewport"</span> <span class="text-gemini-purple">content=</span><span class="text-gemini-green">"width=device-width, initial-scale=1.0"</span><span class="text-gray-500">&gt;</span>
+  <span class="text-gray-500">&lt;title&gt;</span><span class="text-white">Generated Component</span><span class="text-gray-500">&lt;/title&gt;</span>
+  <span class="text-gray-500">&lt;script</span> <span class="text-gemini-purple">src=</span><span class="text-gemini-green">"https://cdn.tailwindcss.com"</span><span class="text-gray-500">&gt;&lt;/script&gt;</span>
+<span class="text-gray-500">&lt;/head&gt;</span>
+<span class="text-gray-500">&lt;body</span> <span class="text-gemini-purple">class=</span><span class="text-gemini-green">"bg-gray-100 p-8"</span><span class="text-gray-500">&gt;</span>
+  <span class="text-gray-500">&lt;div</span> <span class="text-gemini-purple">class=</span><span class="text-gemini-green">"max-w-sm mx-auto bg-white rounded-xl shadow-md overflow-hidden"</span><span class="text-gray-500">&gt;</span>
+    <span class="text-gray-500">&lt;div</span> <span class="text-gemini-purple">class=</span><span class="text-gemini-green">"p-8"</span><span class="text-gray-500">&gt;</span>
+      <span class="text-gray-500">&lt;div</span> <span class="text-gemini-purple">class=</span><span class="text-gemini-green">"uppercase tracking-wide text-sm text-indigo-500 font-semibold"</span><span class="text-gray-500">&gt;</span>Case study<span class="text-gray-500">&lt;/div&gt;</span>
+      <span class="text-gray-500">&lt;a</span> <span class="text-gemini-purple">href=</span><span class="text-gemini-green">"#"</span> <span class="text-gemini-purple">class=</span><span class="text-gemini-green">"block mt-1 text-lg leading-tight font-medium text-black hover:underline"</span><span class="text-gray-500">&gt;</span>Finding customers for your new business<span class="text-gray-500">&lt;/a&gt;</span>
+      <span class="text-gray-500">&lt;p</span> <span class="text-gemini-purple">class=</span><span class="text-gemini-green">"mt-2 text-gray-500"</span><span class="text-gray-500">&gt;</span>Getting a new business off the ground is a lot of hard work. Here are five ideas you can use to find your first customers.<span class="text-gray-500">&lt;/p&gt;</span>
+    <span class="text-gray-500">&lt;/div&gt;</span>
+  <span class="text-gray-500">&lt;/div&gt;</span>
+<span class="text-gray-500">&lt;/body&gt;</span>
+<span class="text-gray-500">&lt;/html&gt;</span></code></pre>
+</div>
+</div>
+<div class="h-1/3 flex flex-col bg-white dark:bg-[#1A1A1D] rounded-xl border border-gray-200 dark:border-gray-700 overflow-hidden">
+<div class="flex items-center justify-between px-4 py-2 border-b border-gray-200 dark:border-gray-700">
+<p class="font-semibold text-gray-900 dark:text-white text-sm">Live Preview</p>
+<div class="flex items-center gap-2">
+<button class="text-gray-400 dark:text-gray-500 hover:text-black dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined !text-lg">desktop_windows</span>
+</button>
+<button class="text-gray-400 dark:text-gray-500 hover:text-black dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined !text-lg">tablet_mac</span>
+</button>
+<button class="text-gray-400 dark:text-gray-500 hover:text-black dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined !text-lg">smartphone</span>
+</button>
+</div>
+</div>
+<div class="flex-1 bg-gray-100 p-2 overflow-auto">
+<iframe class="w-full h-full border-0 rounded-md" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;script src='https://cdn.tailwindcss.com'&gt;&lt;/script&gt;&lt;/head&gt;&lt;body class='bg-gray-100 p-8'&gt;&lt;div class='max-w-sm mx-auto bg-white rounded-xl shadow-md overflow-hidden'&gt;&lt;div class='p-8'&gt;&lt;div class='uppercase tracking-wide text-sm text-indigo-500 font-semibold'&gt;Case study&lt;/div&gt;&lt;a href='#' class='block mt-1 text-lg leading-tight font-medium text-black hover:underline'&gt;Finding customers for your new business&lt;/a&gt;&lt;p class='mt-2 text-gray-500'&gt;Getting a new business off the ground is a lot of hard work. Here are five ideas you can use to find your first customers.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+</div>
+</div>
+</div>
+<div class="col-span-4 flex flex-col bg-white dark:bg-[#1A1A1D] rounded-xl border border-gray-200 dark:border-gray-800">
+<div class="flex-1 p-6 flex flex-col gap-6 overflow-y-auto min-h-0">
+<div class="flex gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 shrink-0" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3NxNEMZOLjvnYx_53Vi5NVJXiOTjLSVqWIyuW_M87QykAIeCDrOhHZjOndAa-bm2ar3-71pQvFdPiUXs8n5YfqglBEp-rDlo8z69uW3q6KXvZWFE4C-AVPUtl1ejyqJT0aMeKJfYK6r6JSr3xGvsBSQYkYay4O6vkFuIHFiGH9UOyA-ZF2qpCkyyzTOnouOd9c4slpVFxwax7NHNk3MXoWTvcLZo-XfImV9R4uOKvHej2qIJ-1spYrg7syJOUHVIaMzq47PFMifk");'></div>
+<div class="flex flex-col gap-1.5">
+<p class="font-bold text-gray-900 dark:text-white">You</p>
+<p class="text-gray-700 dark:text-gray-300">Create a simple Tailwind CSS card component for a blog post.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="size-8 rounded-full flex items-center justify-center shrink-0 bg-gradient-to-br from-gemini-blue to-gemini-purple">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1, 'opsz' 20">auto_awesome</span>
+</div>
+<div class="flex flex-col gap-1.5 min-w-0">
+<p class="font-bold text-gray-900 dark:text-white">Gemini</p>
+<p class="text-gray-700 dark:text-gray-300">Of course. Here is a simple card component created with Tailwind CSS. I've generated the HTML and you can see the live preview on the left.</p>
+<div class="flex gap-2 mt-2">
+<button class="flex items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm"><span class="material-symbols-outlined !text-base">thumb_up</span>Good response</button>
+<button class="flex items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-red-500 transition-colors text-sm"><span class="material-symbols-outlined !text-base">thumb_down</span>Bad response</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 border-t border-gray-200 dark:border-gray-700">
+<div class="relative">
+<input class="w-full bg-gray-100 dark:bg-background-dark border-gray-200 dark:border-gray-700 rounded-lg pl-4 pr-10 py-2.5 focus:ring-primary focus:border-primary text-sm" placeholder="Enter a prompt..." type="text"/>
+<button class="absolute inset-y-0 right-0 flex items-center justify-center size-10 text-gray-400 dark:text-gray-500 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

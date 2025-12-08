@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat Hub - Family Messaging</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13b6ec",
+            "background-light": "#f6f8f8",
+            "background-dark": "#101d22",
+          },
+          fontFamily: {
+            "display": ["Be Vietnam Pro"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="mx-auto flex h-screen max-w-md flex-col">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex shrink-0 items-center justify-between border-b border-white/10 bg-background-light/80 p-4 pb-3 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-zinc-500 dark:text-zinc-400">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h2 class="flex-1 text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white">Miller Family 🏡</h2>
+</div>
+<div class="flex items-center">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full text-zinc-500 dark:text-zinc-400">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 overflow-y-auto px-4 pt-4">
+<div class="flex flex-col gap-4">
+<!-- Timestamp -->
+<div class="flex justify-center">
+<span class="rounded-full bg-zinc-200/50 px-3 py-1 text-xs font-medium text-zinc-500 dark:bg-zinc-700/50 dark:text-zinc-400">Today</span>
+</div>
+<!-- Isaac's Message -->
+<div class="flex items-end gap-3 self-start">
+<div class="aspect-square w-10 shrink-0 rounded-full bg-cover bg-center bg-no-repeat" data-alt="Avatar of Isaac, an abstract orange and yellow gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBrDXlHFXXXA1TEKJX_d0AgjSh-T8gxNT-GDxJiBeNVc6wcho3t36hQY1nFUVOBZ-R_UEHSbsrDZtieWlCvKAqhR6up6cjbfmjK61HRdHAO9LD5vmfpfuEWBCBvYbRJAAC3J1sKlfFQryNwfA7U-7KiLDrPwOP5pu4WZVN30V5rmPnrU2nYZd6SgROuOZMr6X7jqfVf5EIEAhueMUUBSe1dDqOMS0ktOUtUxO968rK0OVzevVb9EEYEuHuNUupSkeMEicPVQID6k-k");'></div>
+<div class="flex flex-1 flex-col items-start gap-1">
+<p class="text-[13px] font-medium leading-normal text-orange-500 dark:text-orange-400 max-w-[360px]">Isaac</p>
+<p class="flex max-w-[280px] rounded-2xl rounded-bl-md bg-zinc-200 px-4 py-3 text-base font-normal leading-normal text-zinc-800 dark:bg-[#233f48] dark:text-white">Hey, check out this article I found about our next vacation spot. Looks amazing!</p>
+</div>
+</div>
+<!-- Isaac's Shared Article -->
+<div class="flex items-end gap-3 self-start">
+<div class="w-10 shrink-0"></div>
+<div class="flex flex-1 flex-col items-start gap-2">
+<div class="flex w-full max-w-[280px] cursor-pointer items-center gap-3 rounded-2xl bg-zinc-200 p-3 dark:bg-[#233f48]">
+<div class="aspect-square size-12 shrink-0 rounded-lg bg-cover bg-center bg-no-repeat" data-alt="A beautiful tropical beach with palm trees and clear blue water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCH6gvHnsWKDTzdhfVefiB3Sn_qotdigPwVqEJA27Z1P4FSw8vUQ3AypHq5j0J4Y7z0yWtjZT6xUGwGDrTDBjHzfR4JXHkOgz31JmVblHFCbvcDoLVJ88aa3yXYYcM1UgcfMkhI07fGfq9UIvZpRt5I-3r-I7TSo4rZV3M2EH3M92EapY_Up_MOlqgMcjpbA6_fSusxdJe2Uux0OwDziKTQyNIn_zSd3Bs79FoBNprLM8Rhk9XooRxjhqFc0XeKFc45PrEDXIW_ysia");'></div>
+<p class="flex-1 text-sm font-medium leading-normal line-clamp-2 text-zinc-800 dark:text-white">The 10 Best Family Vacation Spots for 2024</p>
+</div>
+</div>
+</div>
+<!-- Nigel's Message -->
+<div class="flex items-end gap-3 self-start">
+<div class="aspect-square w-10 shrink-0 rounded-full bg-cover bg-center bg-no-repeat" data-alt="Avatar of Nigel, an abstract green and teal gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAK-wKkGmkUXD1TCZFXKomA7vzi2Z8U-ALFCLnUglYl7I7fsju0_WTyQhNyAOulkR4_3KIfjrJwKQxflWW8jYJu0s3816mUyTDCqArTrZPqzF_W0ra1rIBL9WJImtDCK_n31lusGOv8_00o1493v8qEE23faxAP9LPaU2RW2SFYzUidpC9Q7YgxsjgzVQE7oeT6TVpLNqVns6tF8I4FHSahG2bw-hte6FIIbt2d7v2MyuHFSQrtwsx7WuPI9J9JvMa_MrfnN6h7eL-k");'></div>
+<div class="flex flex-1 flex-col items-start gap-1">
+<p class="text-[13px] font-medium leading-normal text-green-600 dark:text-green-500 max-w-[360px]">Nigel</p>
+<p class="flex max-w-[280px] rounded-2xl rounded-bl-md bg-zinc-200 px-4 py-3 text-base font-normal leading-normal text-zinc-800 dark:bg-[#233f48] dark:text-white">Wow, that does look incredible. Thanks for sharing!</p>
+</div>
+</div>
+<!-- Your Message -->
+<div class="flex items-end gap-3 self-end justify-end">
+<div class="flex flex-1 flex-col items-end gap-1">
+<p class="text-right text-[13px] font-medium leading-normal text-zinc-500 dark:text-[#92bbc9] max-w-[360px]">You</p>
+<p class="flex max-w-[280px] rounded-2xl rounded-br-md bg-primary px-4 py-3 text-base font-normal leading-normal text-white">I'm in! Let's start planning.</p>
+</div>
+</div>
+<!-- Your Shared Photo -->
+<div class="flex items-end gap-3 self-end justify-end">
+<div class="flex flex-1 flex-col items-end gap-2">
+<div class="group relative max-w-[280px] cursor-pointer overflow-hidden rounded-2xl rounded-br-md">
+<img class="w-full" data-alt="A family smiling together on a sunny day during a previous vacation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOkcFXX50y3lEZEg7xvvsSvBs_QprtKNMcKUZ0nGsfQWH6S6b1xjiTwi6pTjHHf5woVc7k0Cb9wYzCgiipjV77tvTX_QUSI6xVDIUJ3L_gJocIf8vQ0wVBC4GnsxoA5LVo0PZqqSa0JA42oWNRu3x6HDquEeTXLFmCoo3jn9LfhIC5mt7BGymFevIjK5qYa6BiNan1DA2MDuFQrleeSfhKeF-OGJP4MROl7oPbnCEkixs47uD5teSJ6KXjxaRqhEyzBgX2G4Sqgon2"/>
+<div class="absolute inset-0 bg-black/10 transition-colors group-hover:bg-black/20"></div>
+</div>
+</div>
+</div>
+<!-- Read Receipt -->
+<div class="flex justify-end pr-2">
+<p class="text-xs text-zinc-400 dark:text-zinc-500">Read by everyone</p>
+</div>
+<!-- Typing Indicator -->
+<div class="flex items-end gap-3 self-start pt-2">
+<div class="aspect-square w-10 shrink-0 rounded-full bg-cover bg-center bg-no-repeat" data-alt="Avatar of Isaac, an abstract orange and yellow gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNm_2ShJNU1qXT85p3JOpa9mZxsaR0IXn0PNbohqH3kWDVR_yDhsHYpB8Ksh-2v3L9P8pvKwjzxAnT02gW4c-fiYdZcFiVv0TDoTr6vejQ0ZZjvMLzeu50BrPbHQ5vFckRy1jbOaJFPiXl_jRc1cUJWkh08I4gZYLTcmGTRGnMCTHI-6SOyOQY_KfHohUQmYz9__YnZOQ02EDjO__ir5_K2h-9QNGZS0wh1RiF21O-XvZCRAme4Doo9Hg0cDZRfY2zd84VrqLYuK4k");'></div>
+<div class="flex h-[46px] items-center">
+<div class="flex items-center gap-1.5 rounded-2xl rounded-bl-md bg-zinc-200 px-4 py-3 dark:bg-[#233f48]">
+<div class="size-2 animate-[bounce_1s_infinite_0.1s] rounded-full bg-zinc-400 dark:bg-zinc-500"></div>
+<div class="size-2 animate-[bounce_1s_infinite_0.2s] rounded-full bg-zinc-400 dark:bg-zinc-500"></div>
+<div class="size-2 animate-[bounce_1s_infinite_0.3s] rounded-full bg-zinc-400 dark:bg-zinc-500"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Message Input Bar -->
+<div class="sticky bottom-0 mt-2 flex w-full shrink-0 items-center gap-2 border-t border-zinc-200 bg-background-light p-4 dark:border-white/10 dark:bg-background-dark">
+<button class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-zinc-200/80 text-zinc-600 dark:bg-zinc-700/80 dark:text-zinc-300">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<div class="relative flex-1">
+<input class="w-full rounded-full border-none bg-zinc-200/80 py-2.5 pl-4 pr-12 text-zinc-900 placeholder:text-zinc-500 focus:ring-2 focus:ring-primary/50 dark:bg-zinc-700/80 dark:text-white dark:placeholder:text-zinc-400" placeholder="Type a message..." type="text"/>
+<button class="absolute bottom-0 right-0 top-0 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-zinc-600 dark:text-zinc-300">
+<span class="material-symbols-outlined text-2xl">sentiment_satisfied</span>
+</button>
+</div>
+<button class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+</div>
+</div>
+<style>
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-6px); }
+    }
+  </style>
+</body></html>

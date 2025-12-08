@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Always-On Family Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4FD1C5",
+              "background-light": "#f6f8f8",
+              "background-dark": "#1A202C",
+              "card-light": "#ffffff",
+              "card-dark": "#2D3748",
+              "text-light": "#1A202C",
+              "text-dark": "#E2E8F0",
+              "text-muted-light": "#718096",
+              "text-muted-dark": "#A0AEC0",
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col text-text-light dark:text-text-dark">
+<main class="flex-1 pb-28">
+<!-- Header -->
+<header class="p-4 pt-6">
+<div class="flex items-center justify-between h-12">
+<div>
+<p class="text-[28px] font-bold leading-tight">The Millers</p>
+<p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark">Tuesday, October 26</p>
+</div>
+<button class="flex items-center justify-center rounded-full h-12 w-12 text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<!-- Calendar Widget -->
+<section class="px-4 py-2">
+<div class="bg-card-light dark:bg-card-dark rounded-lg p-4">
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] pb-3">Upcoming Events</h2>
+<div class="flex flex-col gap-2">
+<!-- Event 1 -->
+<div class="flex items-center gap-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12 text-primary">
+<span class="material-symbols-outlined">sports_soccer</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal line-clamp-1">Soccer Practice</p>
+<p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark line-clamp-2">Today</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark">4:00 PM</p></div>
+</div>
+<!-- Event 2 -->
+<div class="flex items-center gap-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-red-500/20 shrink-0 size-12 text-red-400">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal line-clamp-1">Dentist Appointment</p>
+<p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark line-clamp-2">Tomorrow</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark">10:30 AM</p></div>
+</div>
+<!-- Event 3 -->
+<div class="flex items-center gap-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-amber-500/20 shrink-0 size-12 text-amber-400">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal line-clamp-1">Family Dinner</p>
+<p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark line-clamp-2">Friday</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark">7:00 PM</p></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote Widget -->
+<section class="px-4 py-2">
+<div class="bg-card-light dark:bg-card-dark rounded-lg p-6 flex flex-col items-center text-center">
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] pb-4">Quote of the Hour</h2>
+<p class="text-2xl font-medium leading-relaxed">"The only way to do great work is to love what you do."</p>
+<p class="text-sm font-normal text-text-muted-light dark:text-text-muted-dark pt-2">- Steve Jobs</p>
+</div>
+</section>
+</main>
+<!-- Stocks Ticker -->
+<footer class="fixed bottom-20 left-0 right-0 w-full h-12 bg-card-light dark:bg-card-dark overflow-hidden whitespace-nowrap">
+<div class="flex h-full animate-[scroll_20s_linear_infinite] hover:pause-animation">
+<div class="flex items-center px-6">
+<span class="font-bold">AAPL</span>
+<span class="ml-2 text-green-500 flex items-center">145.86 <span class="material-symbols-outlined text-base">arrow_drop_up</span></span>
+<span class="ml-1 text-green-500 text-sm">(+1.2%)</span>
+</div>
+<div class="flex items-center px-6">
+<span class="font-bold">GOOGL</span>
+<span class="ml-2 text-red-500 flex items-center">2780.45 <span class="material-symbols-outlined text-base">arrow_drop_down</span></span>
+<span class="ml-1 text-red-500 text-sm">(-0.8%)</span>
+</div>
+<div class="flex items-center px-6">
+<span class="font-bold">TSLA</span>
+<span class="ml-2 text-green-500 flex items-center">781.53 <span class="material-symbols-outlined text-base">arrow_drop_up</span></span>
+<span class="ml-1 text-green-500 text-sm">(+2.5%)</span>
+</div>
+<div class="flex items-center px-6">
+<span class="font-bold">AMZN</span>
+<span class="ml-2 text-red-500 flex items-center">3304.21 <span class="material-symbols-outlined text-base">arrow_drop_down</span></span>
+<span class="ml-1 text-red-500 text-sm">(-0.2%)</span>
+</div>
+<!-- Duplicate for seamless scroll -->
+<div class="flex items-center px-6">
+<span class="font-bold">AAPL</span>
+<span class="ml-2 text-green-500 flex items-center">145.86 <span class="material-symbols-outlined text-base">arrow_drop_up</span></span>
+<span class="ml-1 text-green-500 text-sm">(+1.2%)</span>
+</div>
+<div class="flex items-center px-6">
+<span class="font-bold">GOOGL</span>
+<span class="ml-2 text-red-500 flex items-center">2780.45 <span class="material-symbols-outlined text-base">arrow_drop_down</span></span>
+<span class="ml-1 text-red-500 text-sm">(-0.8%)</span>
+</div>
+<div class="flex items-center px-6">
+<span class="font-bold">TSLA</span>
+<span class="ml-2 text-green-500 flex items-center">781.53 <span class="material-symbols-outlined text-base">arrow_drop_up</span></span>
+<span class="ml-1 text-green-500 text-sm">(+2.5%)</span>
+</div>
+<div class="flex items-center px-6">
+<span class="font-bold">AMZN</span>
+<span class="ml-2 text-red-500 flex items-center">3304.21 <span class="material-symbols-outlined text-base">arrow_drop_down</span></span>
+<span class="ml-1 text-red-500 text-sm">(-0.2%)</span>
+</div>
+</div>
+<style>
+                @keyframes scroll {
+                    from { transform: translateX(0); }
+                    to { transform: translateX(-50%); }
+                }
+            </style>
+</footer>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 h-20 bg-card-light dark:bg-card-dark border-t border-white/10 flex justify-around items-center">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-medium">Dashboard</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-muted-light dark:text-text-muted-dark">
+<span class="material-symbols-outlined">forum</span>
+<span class="text-xs font-medium">Comms</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-muted-light dark:text-text-muted-dark">
+<span class="material-symbols-outlined">tune</span>
+<span class="text-xs font-medium">Manage</span>
+</button>
+</nav>
+</div>
+</body></html>

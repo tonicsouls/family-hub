@@ -1,0 +1,98 @@
+"use client";
+
+import React from 'react';
+
+export default function DashboardContent() {
+    return (
+        <div className="w-full max-w-7xl mx-auto">
+            <div className="flex flex-wrap justify-between gap-3 mb-8">
+                <div className="flex min-w-72 flex-col gap-2">
+                    <p className="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">
+                        Good Evening, Alex
+                    </p>
+                    <p className="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">
+                        {new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}
+                    </p>
+                </div>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div className="lg:col-span-2 flex flex-col gap-6">
+
+                    {/* Recent Conversations */}
+                    <div className="bg-white dark:bg-[#111418] rounded-xl p-6">
+                        <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-4">Recent Conversations</h3>
+                        <div className="grid grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-4">
+                            {/* Placeholders for chat avatars */}
+                            <div className="flex flex-col gap-3 text-center pb-3 items-center">
+                                <div className="relative">
+                                    <div className="w-24 h-24 bg-gray-300 rounded-full flex items-center justify-center text-2xl font-bold text-gray-600">FC</div>
+                                    <span className="absolute bottom-1 right-1 block h-4 w-4 rounded-full bg-green-500 border-2 border-white dark:border-[#111418]"></span>
+                                </div>
+                                <div>
+                                    <p className="text-gray-900 dark:text-white text-base font-medium leading-normal">Family Chat</p>
+                                    <p className="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">You: See you soon!</p>
+                                </div>
+                            </div>
+
+                            <div className="flex flex-col gap-3 text-center pb-3 items-center">
+                                <div className="relative">
+                                    <div className="w-24 h-24 bg-gray-300 rounded-full flex items-center justify-center text-2xl font-bold text-gray-600">M</div>
+                                </div>
+                                <div>
+                                    <p className="text-gray-900 dark:text-white text-base font-medium leading-normal">Mom</p>
+                                    <p className="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Hey...</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    {/* Game Night Card */}
+                    <div className="bg-white dark:bg-[#111418] rounded-xl p-4">
+                        <div className="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start">
+                            <div className="w-full @xl:w-1/2 bg-gray-700 aspect-video rounded-lg flex items-center justify-center text-white">
+                                Game Art Placeholder
+                            </div>
+                            <div className="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4">
+                                <p className="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Game Night</p>
+                                <div className="flex flex-col gap-1">
+                                    <p className="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Jessie and Dad are online</p>
+                                    <p className="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Last played: Chess</p>
+                                </div>
+                                <button className="mt-4 bg-primary text-white rounded-lg px-5 py-2 hover:bg-primary/90 transition">
+                                    Invite to Play
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                {/* Notifications */}
+                <div className="lg:col-span-1 flex flex-col gap-6">
+                    <div className="bg-white dark:bg-[#111418] rounded-xl p-6">
+                        <div className="flex justify-between items-center mb-4">
+                            <h3 className="text-lg font-bold text-gray-900 dark:text-white">Notifications</h3>
+                            <button className="text-sm font-medium text-primary hover:underline">View All</button>
+                        </div>
+                        <div className="flex flex-col gap-4">
+                            {/* Notification Items */}
+                            <div className="flex items-start gap-4">
+                                <div className="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary">
+                                    <span className="material-symbols-outlined">stadia_controller</span>
+                                </div>
+                                <div className="flex-1">
+                                    <p className="text-gray-900 dark:text-white text-sm font-medium">It's your turn in <span className="font-bold">Chess</span></p>
+                                    <p className="text-gray-500 dark:text-gray-400 text-sm">Dad is waiting.</p>
+                                    <p className="text-gray-400 dark:text-gray-500 text-xs mt-1">45m ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    );
+}

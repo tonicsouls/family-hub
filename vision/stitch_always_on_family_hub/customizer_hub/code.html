@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customizer Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="flex h-screen">
+<!-- SideNavBar -->
+<aside class="flex-shrink-0 w-64 bg-[#111418] flex flex-col justify-between p-4">
+<div class="flex flex-col gap-4">
+<div class="flex gap-3 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Family Hub logo with a simple house icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCWBT06EvXo3Xvgwz4Sl5YMxMUOLGnYyFxWCsdlLBQJdZI-H4_tM_izmFLij0cI2nYiqLLgHOTkKPdO2xrJuFT_dclAsLex8S3Bnvb-A76HJWX3qaSpKTMOlrwLcYiWmlfsp8hxFk0YJ5heBVKoxz9oxTqNI-BK8BGjRC5PjZrgNSHUK1mRHrWFDA6TXwAbv7zkYsGKcUnRM0_Zyf9uKyC3S7CBjc_KK6oB10YdWJNR0j1NyLQnK2Vl8EQHVKX8Bbi-6RI0b7hJ7Q");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Family Hub</h1>
+<p class="text-[#9dabb9] text-sm font-normal leading-normal">Standard Plan</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/10 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/10 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">stadia_controller</span>
+<p class="text-sm font-medium leading-normal">Gaming Hub</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/10 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">chat</span>
+<p class="text-sm font-medium leading-normal">Communicate</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/10 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-sm font-medium leading-normal">Management</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">palette</span>
+<p class="text-sm font-medium leading-normal">Customizer</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Upgrade Plan</span>
+</button>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/10 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<p class="text-sm font-medium leading-normal">Help</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-white/70 hover:text-white hover:bg-white/10 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium leading-normal">Logout</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col h-screen overflow-y-auto">
+<div class="flex-1 p-6 md:p-8 lg:p-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 h-full">
+<!-- Left Column: Input and Controls -->
+<div class="flex flex-col gap-8">
+<!-- PageHeading -->
+<div class="flex flex-col gap-3">
+<p class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Content Standardizer</p>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Paste a URL to scrape, extract, and re-format the content into a consistent, clean internal UI.</p>
+</div>
+<!-- TextField -->
+<div class="flex flex-col gap-4">
+<label class="flex flex-col w-full">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">Paste URL to Standardize</p>
+<div class="flex w-full items-stretch rounded-lg">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 focus:border-primary h-14 placeholder:text-gray-500 dark:placeholder:text-gray-500 p-[15px] rounded-r-none border-r-0 pr-2 text-base font-normal leading-normal" placeholder="Paste any article, recipe, or blog post link" value=""/>
+<div class="text-gray-500 dark:text-gray-400 flex border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 items-center justify-center pr-[15px] rounded-r-lg border-l-0">
+<span class="material-symbols-outlined">link</span>
+</div>
+</div>
+</label>
+</div>
+<!-- SingleButton -->
+<div class="flex">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Process URL</span>
+</button>
+</div>
+</div>
+<!-- Right Column: Content Preview -->
+<div class="flex flex-col bg-white dark:bg-gray-900/50 rounded-xl border border-gray-200 dark:border-gray-800 h-full">
+<!-- EmptyState -->
+<div class="flex flex-col items-center justify-center text-center p-6 flex-1">
+<div class="flex flex-col items-center gap-6">
+<div class="bg-center bg-no-repeat aspect-video bg-contain w-full max-w-[360px]" data-alt="An abstract illustration representing content and documents" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXvyCjsWPNwRVI0TrYTyQgi_kALvubXyWliDeBwo43KzzJj2NTTKKqEAbTx78cP6anDKrzVDp_j9185ooj15VwMBSew7nFk_W9yAR7x6v2GkNKdIG4c4hl129HdHxb7ivafAVgwnlki_wXZ4msRcotmUQnZZjX17eADBNsUzDh3XiReeqUI-7Qc6EAB4QkTfUOd1KbRBw0pOsoX3LdLxwlPEvOPQ1CFk1BwuRs0N5TuVxlARVp3YOuWI3Jq_xRp_4bjxLlk-EnBNw");'></div>
+<div class="flex max-w-[480px] flex-col items-center gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Paste a link to get started</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Your standardized content will appear here once you process a valid URL.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors">
+<span class="truncate">Learn More</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

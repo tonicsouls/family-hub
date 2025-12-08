@@ -1,14 +1,7 @@
 import { NextResponse } from 'next/server';
-import { getServerSession } from 'next-auth/next';
-import { authOptions } from '../../auth/[...nextauth]/route';
+
 
 export async function GET() {
-  const session = await getServerSession(authOptions);
-
-  if (!session?.user?.id) {
-    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
-  }
-
   const civilizations = [
     { name: 'Indus Valley Civilization', wikiTitle: 'Indus Valley Civilisation' },
     { name: 'Mesopotamia', wikiTitle: 'Mesopotamia' },

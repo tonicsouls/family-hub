@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Always-On Family Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<main class="flex flex-1 flex-col items-center justify-center p-4 sm:p-6 lg:p-8">
+<div class="layout-content-container grid w-full max-w-7xl grid-cols-1 gap-6 lg:grid-cols-3 lg:gap-8">
+<div class="flex flex-col gap-6 lg:col-span-2">
+<!-- Page Heading & Calendar Card -->
+<div class="flex h-full flex-col rounded-xl bg-white/5 p-6 backdrop-blur-sm">
+<div class="flex flex-wrap items-baseline justify-between gap-3 pb-6">
+<div class="flex min-w-72 flex-col gap-2">
+<p class="text-4xl font-black leading-tight tracking-[-0.033em] text-white/90 sm:text-5xl">Wednesday, October 26</p>
+<p class="text-lg font-normal leading-normal text-white/60">10:30 AM</p>
+</div>
+</div>
+<div class="flex flex-col">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-white/90 pb-3 pt-5">Upcoming Events</h2>
+<div class="flex flex-col divide-y divide-white/10">
+<div class="flex min-h-[72px] items-center justify-between gap-4 py-3">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">sports_soccer</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal text-white/90 line-clamp-1">Soccer Practice</p>
+<p class="text-sm font-normal leading-normal text-white/60 line-clamp-2">Leo</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-base font-normal leading-normal text-white/90">4:00 PM - 5:30 PM</p>
+</div>
+</div>
+<div class="flex min-h-[72px] items-center justify-between gap-4 py-3">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal text-white/90 line-clamp-1">Dentist Appointment</p>
+<p class="text-sm font-normal leading-normal text-white/60 line-clamp-2">Mia</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-base font-normal leading-normal text-white/90">6:00 PM</p>
+</div>
+</div>
+<div class="flex min-h-[72px] items-center justify-between gap-4 py-3">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">cake</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal text-white/90 line-clamp-1">Grandma's Birthday Dinner</p>
+<p class="text-sm font-normal leading-normal text-white/60 line-clamp-2">Family</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-base font-normal leading-normal text-white/90">7:30 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quote Widget -->
+<div class="flex flex-col justify-center rounded-xl bg-white/5 p-6 backdrop-blur-sm lg:p-8">
+<div class="flex flex-grow flex-col items-start justify-center text-left">
+<p class="text-3xl font-medium leading-snug text-white/90">"The only way to do great work is to love what you do."</p>
+<p class="mt-4 text-lg italic text-white/60">- Steve Jobs</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Stocks Ticker -->
+<footer class="w-full bg-black/20 backdrop-blur-sm">
+<div class="relative flex h-16 w-full items-center overflow-hidden">
+<div class="flex w-max animate-[scroll_40s_linear_infinite] items-center">
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">AAPL</p>
+<p class="mr-3 text-white/90">172.28</p>
+<div class="flex items-center text-green-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_up</span>
+<p>+1.25%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">GOOGL</p>
+<p class="mr-3 text-white/90">139.75</p>
+<div class="flex items-center text-red-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_down</span>
+<p>-0.82%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">TSLA</p>
+<p class="mr-3 text-white/90">245.01</p>
+<div class="flex items-center text-green-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_up</span>
+<p>+2.55%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">AMZN</p>
+<p class="mr-3 text-white/90">137.99</p>
+<div class="flex items-center text-red-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_down</span>
+<p>-1.11%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+<!-- Duplicate for seamless scroll -->
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">AAPL</p>
+<p class="mr-3 text-white/90">172.28</p>
+<div class="flex items-center text-green-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_up</span>
+<p>+1.25%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">GOOGL</p>
+<p class="mr-3 text-white/90">139.75</p>
+<div class="flex items-center text-red-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_down</span>
+<p>-0.82%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">TSLA</p>
+<p class="mr-3 text-white/90">245.01</p>
+<div class="flex items-center text-green-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_up</span>
+<p>+2.55%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+<div class="flex shrink-0 items-center px-6">
+<p class="mr-3 font-semibold text-white/90">AMZN</p>
+<p class="mr-3 text-white/90">137.99</p>
+<div class="flex items-center text-red-400">
+<span class="material-symbols-outlined text-lg">arrow_drop_down</span>
+<p>-1.11%</p>
+</div>
+</div>
+<div class="h-6 w-px shrink-0 bg-white/20"></div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+<style>
+    @keyframes scroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+  </style>
+</body></html>

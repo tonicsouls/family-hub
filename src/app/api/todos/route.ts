@@ -1,20 +1,13 @@
 import { db } from '@/lib/db';
 import { NextResponse } from 'next/server';
-import { getServerSession } from 'next-auth/next';
-import { authOptions } from '../auth/[...nextauth]/route';
+
 
 /**
  * Handles GET requests to fetch all todo items for the logged-in user.
  */
 export async function GET() {
-  const session = await getServerSession(authOptions);
-
-  if (!session?.user?.id) {
-    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
-    const todos = db.prepare('SELECT * FROM todos WHERE user_id = ? ORDER BY created_at DESC').all(session.user.id);
+    const todos = db.prepare('SELECT * FROM todos ORDER BY created_at DESC').all();
     return NextResponse.json(todos);
   } catch (error) {
     console.error('Failed to fetch todos:', error);
@@ -26,12 +19,6 @@ export async function GET() {
  * Handles POST requests to create a new todo item for the logged-in user.
  */
 export async function POST(request: Request) {
-  const session = await getServerSession(authOptions);
-
-  if (!session?.user?.id) {
-    return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
     const { task } = await request.json();
 
@@ -39,9 +26,8 @@ export async function POST(request: Request) {
       return NextResponse.json({ message: 'Task content is required' }, { status: 400 });
     }
 
-    const stmt = db.prepare('INSERT INTO todos (task, user_id) VALUES (?, ?)');
-    // Use the user ID from the session for security
-    const info = stmt.run(task, session.user.id);
+    const stmt = db.prepare('INSERT INTO todos (task) VALUES (?)');
+    const info = stmt.run(task);
 
     const newTodo = db.prepare('SELECT * FROM todos WHERE id = ?').get(info.lastInsertRowid);
 

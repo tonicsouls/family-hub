@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from 'react';
-import { useSession } from 'next-auth/react';
 
 interface Article {
   title: string;
@@ -13,18 +12,11 @@ interface Article {
 }
 
 const PokemonNews = () => {
-  const { data: session, status } = useSession();
   const [articles, setArticles] = useState<Article[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    // Only fetch if authenticated
-    if (status !== 'authenticated') {
-      setIsLoading(false);
-      return;
-    }
-
     const fetchPokemonNews = async () => {
       try {
         const response = await fetch('/api/news/pokemon');
@@ -41,7 +33,7 @@ const PokemonNews = () => {
     };
 
     fetchPokemonNews();
-  }, [session, status]); // Refetch if session status changes
+  }, []); // Empty dependency array means this runs once on mount
 
   if (isLoading) {
     return <div className="p-4 text-center">Loading Pokémon news...</div>;
