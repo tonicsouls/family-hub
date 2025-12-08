@@ -48,9 +48,9 @@ export default function ChessGame() {
     }
 
     return (
-        <div className="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center">
+        <div className="bg-white dark:bg-[#111418] p-6 rounded-xl shadow-lg flex flex-col items-center border border-white/10">
             <div className="mb-4 flex justify-between w-full items-center">
-                <h3 className="text-xl font-bold text-gray-800">♟️ Family Chess Arena</h3>
+                <h3 className="text-xl font-bold text-gray-800 dark:text-gray-200">♟️ Family Chess Arena</h3>
                 <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-bold">
                     {status || "White's turn"}
                 </span>

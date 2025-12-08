@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Link from 'next/link';
 
 export default function DashboardContent() {
     return (
@@ -21,10 +22,14 @@ export default function DashboardContent() {
 
                     {/* Recent Conversations */}
                     <div className="bg-white dark:bg-[#111418] rounded-xl p-6">
-                        <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-4">Recent Conversations</h3>
+                        <div className="flex justify-between items-center mb-4">
+                            <h3 className="text-lg font-bold text-gray-900 dark:text-white">Recent Conversations</h3>
+                            <Link href="/chat" className="text-sm font-medium text-primary hover:underline">Open Chat</Link>
+                        </div>
+
                         <div className="grid grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-4">
                             {/* Placeholders for chat avatars */}
-                            <div className="flex flex-col gap-3 text-center pb-3 items-center">
+                            <Link href="/chat" className="flex flex-col gap-3 text-center pb-3 items-center hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl p-2 transition">
                                 <div className="relative">
                                     <div className="w-24 h-24 bg-gray-300 rounded-full flex items-center justify-center text-2xl font-bold text-gray-600">FC</div>
                                     <span className="absolute bottom-1 right-1 block h-4 w-4 rounded-full bg-green-500 border-2 border-white dark:border-[#111418]"></span>
@@ -33,9 +38,9 @@ export default function DashboardContent() {
                                     <p className="text-gray-900 dark:text-white text-base font-medium leading-normal">Family Chat</p>
                                     <p className="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">You: See you soon!</p>
                                 </div>
-                            </div>
+                            </Link>
 
-                            <div className="flex flex-col gap-3 text-center pb-3 items-center">
+                            <Link href="/chat" className="flex flex-col gap-3 text-center pb-3 items-center hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl p-2 transition">
                                 <div className="relative">
                                     <div className="w-24 h-24 bg-gray-300 rounded-full flex items-center justify-center text-2xl font-bold text-gray-600">M</div>
                                 </div>
@@ -43,29 +48,31 @@ export default function DashboardContent() {
                                     <p className="text-gray-900 dark:text-white text-base font-medium leading-normal">Mom</p>
                                     <p className="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Hey...</p>
                                 </div>
-                            </div>
+                            </Link>
 
                         </div>
                     </div>
 
                     {/* Game Night Card */}
-                    <div className="bg-white dark:bg-[#111418] rounded-xl p-4">
-                        <div className="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start">
-                            <div className="w-full @xl:w-1/2 bg-gray-700 aspect-video rounded-lg flex items-center justify-center text-white">
-                                Game Art Placeholder
-                            </div>
-                            <div className="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4">
-                                <p className="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Game Night</p>
-                                <div className="flex flex-col gap-1">
-                                    <p className="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Jessie and Dad are online</p>
-                                    <p className="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Last played: Chess</p>
+                    <Link href="/games" className="block transform transition hover:scale-[1.01]">
+                        <div className="bg-white dark:bg-[#111418] rounded-xl p-4 cursor-pointer border border-transparent hover:border-primary/50 transition-colors">
+                            <div className="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start">
+                                <div className="w-full @xl:w-1/2 bg-gray-700 aspect-video rounded-lg flex items-center justify-center text-white">
+                                    <span className="material-symbols-outlined text-6xl opacity-50">videogame_asset</span>
                                 </div>
-                                <button className="mt-4 bg-primary text-white rounded-lg px-5 py-2 hover:bg-primary/90 transition">
-                                    Invite to Play
-                                </button>
+                                <div className="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4">
+                                    <p className="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Game Night</p>
+                                    <div className="flex flex-col gap-1">
+                                        <p className="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Jessie and Dad are online</p>
+                                        <p className="text-gray-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Last played: Chess</p>
+                                    </div>
+                                    <button className="mt-4 bg-primary text-white rounded-lg px-5 py-2 hover:bg-primary/90 transition">
+                                        Invite to Play
+                                    </button>
+                                </div>
                             </div>
                         </div>
-                    </div>
+                    </Link>
 
                 </div>
 
