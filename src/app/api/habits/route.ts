@@ -1,13 +1,18 @@
-import { db } from '@/lib/db';
+import { getDb } from '@/lib/db';
 import { NextResponse } from 'next/server';
 
-
-/**
- * Handles GET requests to fetch all habits for the logged-in user.
- */
-export async function GET() {
+export async function GET(request: Request) {
   try {
-    const habits = db.prepare('SELECT * FROM habits ORDER BY created_at DESC').all();
+    const { searchParams } = new URL(request.url);
+    const member = searchParams.get('member');
+    const db = getDb();
+
+    const habits = member
+      ? db
+          .prepare('SELECT * FROM habits WHERE active = 1 AND (member_slug = ? OR member_slug = ?) ORDER BY sort_order ASC, created_at DESC')
+          .all(member, 'family')
+      : db.prepare('SELECT * FROM habits WHERE active = 1 ORDER BY sort_order ASC, created_at DESC').all();
+
     return NextResponse.json(habits);
   } catch (error) {
     console.error('Failed to fetch habits:', error);
@@ -15,23 +20,24 @@ export async function GET() {
   }
 }
 
-/**
- * Handles POST requests to create a new habit for the logged-in user.
- */
 export async function POST(request: Request) {
   try {
-    const { name } = await request.json();
+    const body = await request.json();
+    const name = body?.name?.trim();
+    const memberSlug = (body?.member_slug || 'family').toLowerCase();
+    const xpValue = Number(body?.xp_value ?? 15);
 
     if (!name) {
       return NextResponse.json({ message: 'Habit name is required' }, { status: 400 });
     }
-    
-    // Assuming user_id can be nullable or a default is handled by the DB for unauthenticated habits
-    const stmt = db.prepare('INSERT INTO habits (name) VALUES (?)');
-    const info = stmt.run(name);
+
+    const db = getDb();
+    const user = db.prepare('SELECT id FROM users WHERE slug = ?').get(memberSlug) as { id: number } | undefined;
+    const info = db
+      .prepare('INSERT INTO habits (user_id, member_slug, name, xp_value) VALUES (?, ?, ?, ?)')
+      .run(user?.id ?? null, memberSlug, name, xpValue);
 
     const newHabit = db.prepare('SELECT * FROM habits WHERE id = ?').get(info.lastInsertRowid);
-
     return NextResponse.json(newHabit, { status: 201 });
   } catch (error) {
     console.error('Failed to create habit:', error);
