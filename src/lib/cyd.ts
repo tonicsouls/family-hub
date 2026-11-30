@@ -21,6 +21,12 @@ export interface CydSnapshot {
     next_level_xp: number;
   };
   habits: CydHabitItem[];
+  next_event: {
+    title: string;
+    date: string;
+    time: string | null;
+    member: string;
+  } | null;
   headline: string;
   banner: string | null;
 }
@@ -57,6 +63,16 @@ export function buildCydSnapshot(memberSlug = 'isaac'): CydSnapshot {
     .prepare('SELECT message FROM cyd_banners WHERE active = 1 ORDER BY id DESC LIMIT 1')
     .get() as { message: string } | undefined;
 
+  const nextEventRow = db
+    .prepare(
+      `SELECT title, event_date, event_time, member_slug FROM events
+       WHERE event_date >= ? AND (member_slug = ? OR member_slug = 'family')
+       ORDER BY event_date ASC, event_time ASC, id ASC LIMIT 1`
+    )
+    .get(today, slug) as
+    | { title: string; event_date: string; event_time: string | null; member_slug: string }
+    | undefined;
+
   const poke = getPokemonProfile(slug);
   const nextLevelXp = poke.buddy_level * 100;
 
@@ -77,6 +93,14 @@ export function buildCydSnapshot(memberSlug = 'isaac'): CydSnapshot {
       done: Boolean(h.done),
       xp: h.xp_value,
     })),
+    next_event: nextEventRow
+      ? {
+          title: nextEventRow.title.slice(0, 28),
+          date: nextEventRow.event_date,
+          time: nextEventRow.event_time,
+          member: nextEventRow.member_slug,
+        }
+      : null,
     headline: (feedRow?.cyd_headline || feedRow?.title || 'Ready for a great day!').slice(0, 42),
     banner: bannerRow?.message ? bannerRow.message.slice(0, 42) : null,
   };

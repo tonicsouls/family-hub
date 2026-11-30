@@ -185,3 +185,18 @@ test('8. Auth guard enforces HUB_API_SECRET when configured', () => {
   });
   assert.equal(isAuthorizedRequest(bearerReq), true);
 });
+
+test('9. Calendar reminders persist and surface as next_event in CYD snapshot', () => {
+  const db = getDb();
+  const today = getLocalDateString();
+  db.prepare(
+    `INSERT INTO events (member_slug, title, event_date, event_time, color)
+     VALUES (?, ?, ?, ?, ?)`
+  ).run('isaac', 'Soccer Practice at Field 3', today, '5:00 PM', 'green');
+
+  const snapshot = buildCydSnapshot('isaac');
+  assert.ok(snapshot.next_event);
+  assert.equal(snapshot.next_event.title, 'Soccer Practice at Field 3');
+  assert.equal(snapshot.next_event.time, '5:00 PM');
+  assert.ok(Buffer.byteLength(JSON.stringify(snapshot), 'utf8') < 2048);
+});
